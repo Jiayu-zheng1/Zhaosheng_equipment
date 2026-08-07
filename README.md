@@ -137,4 +137,4 @@ border-helper-next/
 
 ## 📄 许可
 
-项目内未附带 LICENSE 文件,代码仅供学习交流,**未经授权请勿用于商业用途**。
+项目内未附带 LICENSE 文件,代码仅供学习交流,**未经授权请勿用于商业用途 原项目地址：https://github.com/zzbChina/BorderHelper **。

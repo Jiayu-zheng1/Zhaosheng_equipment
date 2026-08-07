@@ -1,0 +1,530 @@
+[
+  {
+    "name": "东吴大都督",
+    "member": [
+      {
+        "camp": "吴",
+        "name": "鲁肃"
+      },
+      {
+        "camp": "吴",
+        "name": "周瑜"
+      },
+      {
+        "camp": "吴",
+        "name": "陆逊"
+      },
+      {
+        "camp": "吴",
+        "name": "吕蒙"
+      }
+    ],
+    "additionalEffect": "谋略+20 速度+19",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 20,
+      "speed": 19
+    }
+  },
+  {
+    "name": "魏之智",
+    "member": [
+      {
+        "camp": "魏",
+        "name": "贾诩"
+      },
+      {
+        "camp": "魏",
+        "name": "程昱"
+      },
+      {
+        "camp": "魏",
+        "name": "荀攸"
+      },
+      {
+        "camp": "魏",
+        "name": "荀彧"
+      },
+      {
+        "camp": "魏",
+        "name": "郭嘉"
+      },
+      {
+        "camp": "魏",
+        "name": "荀彧＆荀攸"
+      }
+    ],
+    "additionalEffect": "谋略+32",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 32,
+      "speed": 0
+    }
+  },
+  {
+    "name": "三国鼎足",
+    "member": [
+      {
+        "camp": "蜀",
+        "name": "刘备"
+      },
+      {
+        "camp": "魏",
+        "name": "曹操"
+      },
+      {
+        "camp": "吴",
+        "name": "孙权"
+      }
+    ],
+    "additionalEffect": "全属性+25",
+    "plus": {
+      "ad": 25,
+      "de": 25,
+      "tact": 25,
+      "speed": 25
+    }
+  },
+  {
+    "name": "五虎上将",
+    "member": [
+      {
+        "camp": "蜀",
+        "name": "赵云"
+      },
+      {
+        "camp": "蜀",
+        "name": "关羽"
+      },
+      {
+        "camp": "蜀",
+        "name": "黄忠"
+      },
+      {
+        "camp": "蜀",
+        "name": "张飞"
+      }
+    ],
+    "additionalEffect": "攻击+35",
+    "plus": {
+      "ad": 35,
+      "de": 0,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "苍天已死",
+    "member": [
+      {
+        "camp": "群",
+        "name": "张角"
+      },
+      {
+        "camp": "群",
+        "name": "张宝"
+      },
+      {
+        "camp": "群",
+        "name": "张梁"
+      }
+    ],
+    "additionalEffect": "谋略+24 【黄天已死】发动率提高10%",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 24,
+      "speed": 0
+    }
+  },
+  {
+    "name": "二乔",
+    "member": [
+      {
+        "camp": "吴",
+        "name": "周瑜"
+      },
+      {
+        "camp": "吴",
+        "name": "大乔"
+      },
+      {
+        "camp": "吴",
+        "name": "小乔"
+      },
+      {
+        "camp": "吴",
+        "name": "孙策"
+      },
+      {
+        "camp": "吴",
+        "name": "小乔＆大乔"
+      }
+    ],
+    "additionalEffect": "谋略+33",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 33,
+      "speed": 0
+    }
+  },
+  {
+    "name": "温侯无双",
+    "member": [
+      {
+        "camp": "群",
+        "name": "吕布"
+      },
+      {
+        "camp": "汉",
+        "name": "吕布"
+      },
+      {
+        "camp": "群",
+        "name": "貂蝉"
+      },
+      {
+        "camp": "汉",
+        "name": "貂蝉"
+      },
+      {
+        "camp": "群",
+        "name": "陈宫"
+      },
+      {
+        "camp": "群",
+        "name": "高顺"
+      },
+      {
+        "camp": "群",
+        "name": "吕姬"
+      }
+    ],
+    "additionalEffect": "攻击+32",
+    "plus": {
+      "ad": 32,
+      "de": 0,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "蜀之智",
+    "member": [
+      {
+        "camp": "蜀",
+        "name": "法正"
+      },
+      {
+        "camp": "蜀",
+        "name": "徐庶"
+      },
+      {
+        "camp": "蜀",
+        "name": "诸葛亮"
+      },
+      {
+        "camp": "蜀",
+        "name": "庞统"
+      }
+    ],
+    "additionalEffect": "谋略+40",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 40,
+      "speed": 0
+    }
+  },
+  {
+    "name": "吴之智",
+    "member": [
+      {
+        "camp": "吴",
+        "name": "鲁肃"
+      },
+      {
+        "camp": "吴",
+        "name": "张昭"
+      },
+      {
+        "camp": "吴",
+        "name": "陆逊"
+      }
+    ],
+    "additionalEffect": "谋略+33",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 33,
+      "speed": 0
+    }
+  },
+  {
+    "name": "桃园结义",
+    "member": [
+      {
+        "camp": "蜀",
+        "name": "刘备"
+      },
+      {
+        "camp": "蜀",
+        "name": "关羽"
+      },
+      {
+        "camp": "蜀",
+        "name": "张飞"
+      }
+    ],
+    "additionalEffect": "防御+40",
+    "plus": {
+      "ad": 0,
+      "de": 40,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "枭雄父子",
+    "member": [
+      {
+        "camp": "吴",
+        "name": "孙策"
+      },
+      {
+        "camp": "吴",
+        "name": "孙坚"
+      },
+      {
+        "camp": "吴",
+        "name": "孙权"
+      }
+    ],
+    "additionalEffect": "攻击+39",
+    "plus": {
+      "ad": 39,
+      "de": 0,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "苦肉计",
+    "member": [
+      {
+        "camp": "吴",
+        "name": "周瑜"
+      },
+      {
+        "camp": "吴",
+        "name": "黄盖"
+      },
+      {
+        "camp": "吴",
+        "name": "甘宁"
+      }
+    ],
+    "additionalEffect": "攻击+20 防御+20",
+    "plus": {
+      "ad": 20,
+      "de": 20,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "司马氏霸府",
+    "member": [
+      {
+        "camp": "晋",
+        "name": "司马炎"
+      },
+      {
+        "camp": "晋",
+        "name": "司马昭"
+      },
+      {
+        "camp": "晋",
+        "name": "司马师"
+      },
+      {
+        "camp": "魏",
+        "name": "司马懿"
+      },
+      {
+        "camp": "晋",
+        "name": "司马懿"
+      }
+    ],
+    "additionalEffect": "防御+17 谋略+19",
+    "plus": {
+      "ad": 0,
+      "de": 17,
+      "tact": 19,
+      "speed": 0
+    }
+  },
+  {
+    "name": "五子良将",
+    "member": [
+      {
+        "camp": "魏",
+        "name": "乐进"
+      },
+      {
+        "camp": "魏",
+        "name": "徐晃"
+      },
+      {
+        "camp": "魏",
+        "name": "张辽"
+      },
+      {
+        "camp": "魏",
+        "name": "张郃"
+      },
+      {
+        "camp": "魏",
+        "name": "于禁"
+      }
+    ],
+    "additionalEffect": "攻击+29",
+    "plus": {
+      "ad": 29,
+      "de": 0,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "魏武强将",
+    "member": [
+      {
+        "camp": "魏",
+        "name": "夏侯渊"
+      },
+      {
+        "camp": "魏",
+        "name": "曹仁"
+      },
+      {
+        "camp": "魏",
+        "name": "夏侯惇"
+      }
+    ],
+    "additionalEffect": "攻击+22 速度+23",
+    "plus": {
+      "ad": 22,
+      "de": 0,
+      "tact": 0,
+      "speed": 23
+    }
+  },
+  {
+    "name": "惧内",
+    "member": [
+      {
+        "camp": "吴",
+        "name": "孙尚香"
+      },
+      {
+        "camp": "群",
+        "name": "祝融夫人"
+      },
+      {
+        "camp": "魏",
+        "name": "张春华"
+      },
+      {
+        "camp": "魏",
+        "name": "王异"
+      }
+    ],
+    "additionalEffect": "前锋受到攻击伤害降低18%，前锋受到策略攻击伤害降低18%",
+    "plus": {
+      "ad": 0,
+      "de": 0,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "驰马西凉",
+    "member": [
+      {
+        "camp": "群",
+        "name": "马超"
+      },
+      {
+        "camp": "群",
+        "name": "马腾"
+      },
+      {
+        "camp": "蜀",
+        "name": "马云禄"
+      },
+      {
+        "camp": "蜀",
+        "name": "马岱"
+      }
+    ],
+    "additionalEffect": "防御+18 速度+32",
+    "plus": {
+      "ad": 0,
+      "de": 18,
+      "tact": 0,
+      "speed": 22
+    }
+  },
+  {
+    "name": "老当益壮",
+    "member": [
+      {
+        "camp": "蜀",
+        "name": "严颜"
+      },
+      {
+        "camp": "蜀",
+        "name": "黄忠"
+      },
+      {
+        "camp": "吴",
+        "name": "黄盖"
+      }
+    ],
+    "additionalEffect": "防御+29 攻城+43",
+    "plus": {
+      "ad": 0,
+      "de": 29,
+      "tact": 0,
+      "speed": 0
+    }
+  },
+  {
+    "name": "不忘初心",
+    "member": [
+      {
+        "camp": "汉",
+        "name": "孙坚"
+      },
+      {
+        "camp": "汉",
+        "name": "曹操"
+      },
+      {
+        "camp": "汉",
+        "name": "刘备"
+      }
+    ],
+    "additionalEffect": "防御+20",
+    "plus": {
+      "ad": 0,
+      "de": 20,
+      "tact": 0,
+      "speed": 0
+    }
+  }
+]

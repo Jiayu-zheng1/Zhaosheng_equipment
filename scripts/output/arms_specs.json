@@ -1,0 +1,170 @@
+[
+  {
+    "name": "护主",
+    "arm_type": "步",
+    "arm_belong": "禁卫",
+    "describe": "受到追击战法伤害降低20%"
+  },
+  {
+    "name": "铁意",
+    "arm_type": "步",
+    "arm_belong": "禁卫",
+    "describe": "受到所有伤害降低6%"
+  },
+  {
+    "name": "负重",
+    "arm_type": "步",
+    "arm_belong": "重步兵",
+    "describe": "战斗中，速度属性降低15"
+  },
+  {
+    "name": "披甲",
+    "arm_type": "步",
+    "arm_belong": "重步兵",
+    "describe": "受到的主动战法伤害降低12%，每回合武将行动前额外降低8%"
+  },
+  {
+    "name": "奇袭",
+    "arm_type": "步",
+    "arm_belong": "白衣死士",
+    "describe": "战斗开始前2回合可以优先行动，且受到的所有伤害降低15%"
+  },
+  {
+    "name": "蛰伏",
+    "arm_type": "步",
+    "arm_belong": "白衣死士",
+    "describe": "战斗开始后受到的首次伤害大幅降低"
+  },
+  {
+    "name": "野战",
+    "arm_type": "步",
+    "arm_belong": "蛮兵",
+    "describe": "处于非建筑领地上战斗时造成的所有伤害提高18%，处于建筑领地上战斗时造成的所有伤害降低8%"
+  },
+  {
+    "name": "惧火",
+    "arm_type": "步",
+    "arm_belong": "藤甲兵",
+    "describe": "受到火攻，燃烧时，自身陷入暴走状态2回合"
+  },
+  {
+    "name": "藤甲",
+    "arm_type": "步",
+    "arm_belong": "藤甲兵",
+    "describe": "除了火攻，燃烧外受到的所有伤害降低30%"
+  },
+  {
+    "name": "弃盾",
+    "arm_type": "步",
+    "arm_belong": "长枪兵",
+    "describe": "克制骑兵系，且被弓兵系克制"
+  },
+  {
+    "name": "长柄",
+    "arm_type": "步",
+    "arm_belong": "长枪兵",
+    "describe": "造成的所有伤害提高8%"
+  },
+  {
+    "name": "轻装",
+    "arm_type": "骑",
+    "arm_belong": "轻骑兵",
+    "describe": "速度属性提升15"
+  },
+  {
+    "name": "冲阵",
+    "arm_type": "骑",
+    "arm_belong": "轻骑兵",
+    "describe": "前四次造成的所有伤害提升18%"
+  },
+  {
+    "name": "迎击",
+    "arm_type": "骑",
+    "arm_belong": "重骑兵",
+    "describe": "前2回合，使自身受到普通攻击伤害时能进行反击（伤害率75%）"
+  },
+  {
+    "name": "不屈",
+    "arm_type": "骑",
+    "arm_belong": "铁骑兵",
+    "describe": "混乱，暴走，怯战，犹豫状态下，自身受到所有伤害降低25%"
+  },
+  {
+    "name": "善弓",
+    "arm_type": "骑",
+    "arm_belong": "弓骑兵",
+    "describe": "可以学习弓兵战法"
+  },
+  {
+    "name": "骑射",
+    "arm_type": "骑",
+    "arm_belong": "弓骑兵",
+    "describe": "自身所有战法距离+1"
+  },
+  {
+    "name": "粮援",
+    "arm_type": "骑",
+    "arm_belong": "木牛流马",
+    "describe": "第2，4，6，8回合行动时，恢复自身一定兵力（恢复率60%）"
+  },
+  {
+    "name": "木械",
+    "arm_type": "骑",
+    "arm_belong": "木牛流马",
+    "describe": "受妖术，恐慌，动摇伤害降低30%，受火攻，燃烧的伤害提高15%"
+  },
+  {
+    "name": "野性",
+    "arm_type": "骑",
+    "arm_belong": "象兵",
+    "describe": "不受指挥战法的影响，受到所有伤害降低10%"
+  },
+  {
+    "name": "远离",
+    "arm_type": "弓",
+    "arm_belong": "长弓兵",
+    "describe": "攻击距离+1"
+  },
+  {
+    "name": "先发",
+    "arm_type": "弓",
+    "arm_belong": "长弓兵",
+    "describe": "前2回合优先行动"
+  },
+  {
+    "name": "短兵",
+    "arm_type": "弓",
+    "arm_belong": "死士",
+    "describe": "攻击距离-1"
+  },
+  {
+    "name": "无畏",
+    "arm_type": "弓",
+    "arm_belong": "死士",
+    "describe": "攻击，防御，谋略属性提升18"
+  },
+  {
+    "name": "弩弓",
+    "arm_type": "弓",
+    "arm_belong": "弩兵",
+    "describe": "造成的所有伤害提高8%"
+  },
+  {
+    "name": "绝援",
+    "arm_type": "弓",
+    "arm_belong": "解烦兵",
+    "describe": "普通攻击后，有20%概率使攻击目标无法恢复兵力，持续1回合"
+  },
+  {
+    "name": "马铠",
+    "arm_type": "骑",
+    "arm_belong": "西凉铁骑",
+    "describe": "战斗开始后，前3回合攻击无视兵种相克，受到普通攻击和追击伤害降低20%"
+  },
+  {
+    "name": "横行",
+    "arm_type": "骑",
+    "arm_belong": "西凉铁骑",
+    "describe": "自身攻击时无视敌方20%防御属性"
+  }
+]

@@ -1,0 +1,6309 @@
+[
+  {
+    "id": 1,
+    "cost": 3.5,
+    "camp": "蜀",
+    "name": "刘备",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1.webp",
+      "1006.webp",
+      "1039.webp",
+      "1044.webp"
+    ],
+    "attr": {
+      "ad": 80,
+      "de": 81,
+      "tact": 80,
+      "speed": 38,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 1.54,
+      "de": 1.83,
+      "tact": 1.28,
+      "speed": 0.92,
+      "demolition": 1.73
+    },
+    "img": "1.jpeg",
+    "tactics_idx": 1
+  },
+  {
+    "id": 2,
+    "cost": 3.5,
+    "camp": "魏",
+    "name": "曹操",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "重骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "2.webp",
+      "1005.webp",
+      "1059.webp",
+      "1029.webp"
+    ],
+    "attr": {
+      "ad": 80,
+      "de": 107,
+      "tact": 90,
+      "speed": 88,
+      "demolition": 6
+    },
+    "grow": {
+      "ad": 1.28,
+      "de": 2.95,
+      "tact": 1.59,
+      "speed": 1.26,
+      "demolition": 0.4
+    },
+    "img": "2.jpeg",
+    "tactics_idx": 2
+  },
+  {
+    "id": 3,
+    "cost": 3,
+    "camp": "吴",
+    "name": "孙权",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "死士",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "3.webp",
+      "1018.webp",
+      "1049.webp",
+      "1054.webp"
+    ],
+    "attr": {
+      "ad": 76,
+      "de": 88,
+      "tact": 85,
+      "speed": 58,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 1.22,
+      "de": 1.28,
+      "tact": 1.62,
+      "speed": 1.11,
+      "demolition": 1.13
+    },
+    "img": "3.jpeg",
+    "tactics_idx": 3
+  },
+  {
+    "id": 4,
+    "cost": 3,
+    "camp": "群",
+    "name": "董卓",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "重骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1037.webp"
+    ],
+    "attr": {
+      "ad": 88,
+      "de": 91,
+      "tact": 68,
+      "speed": 81,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 2.07,
+      "de": 2.3,
+      "tact": 0.79,
+      "speed": 1.64,
+      "demolition": 1.01
+    },
+    "img": "warrior (33).jpeg",
+    "tactics_idx": 4
+  },
+  {
+    "id": 5,
+    "cost": 3,
+    "camp": "群",
+    "name": "马超",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "西凉铁骑",
+      "轻骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "5.webp",
+      "1008.webp",
+      "1047.webp"
+    ],
+    "attr": {
+      "ad": 97,
+      "de": 91,
+      "tact": 45,
+      "speed": 92,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 2.78,
+      "de": 1.84,
+      "tact": 0.52,
+      "speed": 1.54,
+      "demolition": 0.41
+    },
+    "img": "5.jpeg",
+    "tactics_idx": 5
+  },
+  {
+    "id": 6,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "黄月英",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "6.webp",
+      "1001.webp"
+    ],
+    "attr": {
+      "ad": 30,
+      "de": 70,
+      "tact": 94,
+      "speed": 29,
+      "demolition": 19
+    },
+    "grow": {
+      "ad": 0.53,
+      "de": 1.13,
+      "tact": 1.9,
+      "speed": 0.47,
+      "demolition": 1.81
+    },
+    "img": "6.jpeg",
+    "tactics_idx": 6
+  },
+  {
+    "id": 7,
+    "cost": 3,
+    "camp": "吴",
+    "name": "周瑜",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [
+      "7.webp",
+      "1003.webp"
+    ],
+    "attr": {
+      "ad": 70,
+      "de": 92,
+      "tact": 98,
+      "speed": 53,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 1.23,
+      "de": 1.34,
+      "tact": 2.3,
+      "speed": 0.93,
+      "demolition": 1.05
+    },
+    "img": "7.jpeg",
+    "tactics_idx": 7
+  },
+  {
+    "id": 8,
+    "cost": 2,
+    "camp": "汉",
+    "name": "蔡文姬",
+    "gender": "女",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "弓骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "8.webp"
+    ],
+    "attr": {
+      "ad": 61,
+      "de": 72,
+      "tact": 90,
+      "speed": 85,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 0.82,
+      "de": 0.8,
+      "tact": 1.31,
+      "speed": 0.95,
+      "demolition": 0.14
+    },
+    "img": "8.jpeg",
+    "tactics_idx": 8
+  },
+  {
+    "id": 9,
+    "cost": 3.5,
+    "camp": "吴",
+    "name": "吕蒙",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "死士",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "9.webp",
+      "1004.webp",
+      "1041.webp"
+    ],
+    "attr": {
+      "ad": 86,
+      "de": 92,
+      "tact": 93,
+      "speed": 54,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.66,
+      "de": 2.23,
+      "tact": 1.64,
+      "speed": 0.87,
+      "demolition": 0.87
+    },
+    "img": "9.jpeg",
+    "tactics_idx": 9
+  },
+  {
+    "id": 10,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "貂蝉",
+    "gender": "女",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (129).jpeg"
+    ],
+    "attr": {
+      "ad": 79,
+      "de": 74,
+      "tact": 88,
+      "speed": 68,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 1.24,
+      "de": 1.07,
+      "tact": 1.6,
+      "speed": 1.07,
+      "demolition": 0.72
+    },
+    "img": "warrior (13).png",
+    "tactics_idx": 10
+  },
+  {
+    "id": 11,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "何太后",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 68,
+      "de": 77,
+      "tact": 81,
+      "speed": 53,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.82,
+      "de": 1.4,
+      "tact": 1.37,
+      "speed": 0.64,
+      "demolition": 0.72
+    },
+    "img": "warrior (102).jpeg",
+    "tactics_idx": 11
+  },
+  {
+    "id": 12,
+    "cost": 3,
+    "camp": "魏",
+    "name": "荀彧",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "12.webp",
+      "1009.webp",
+      "1056.webp"
+    ],
+    "attr": {
+      "ad": 47,
+      "de": 89,
+      "tact": 96,
+      "speed": 85,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 0.55,
+      "de": 1.56,
+      "tact": 2.25,
+      "speed": 1.49,
+      "demolition": 0.44
+    },
+    "img": "12.jpeg",
+    "tactics_idx": 12
+  },
+  {
+    "id": 13,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "曹丕",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "死士",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (133).jpeg"
+    ],
+    "attr": {
+      "ad": 83,
+      "de": 78,
+      "tact": 83,
+      "speed": 45,
+      "demolition": 11
+    },
+    "grow": {
+      "ad": 1.45,
+      "de": 1.26,
+      "tact": 1.45,
+      "speed": 0.79,
+      "demolition": 0.97
+    },
+    "img": "warrior (89).jpeg",
+    "tactics_idx": 13
+  },
+  {
+    "id": 14,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "张春华",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (138).jpeg"
+    ],
+    "attr": {
+      "ad": 77,
+      "de": 56,
+      "tact": 82,
+      "speed": 55,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.24,
+      "de": 0.75,
+      "tact": 1.55,
+      "speed": 1.04,
+      "demolition": 1.02
+    },
+    "img": "warrior (88).jpeg",
+    "tactics_idx": 14
+  },
+  {
+    "id": 15,
+    "cost": 3,
+    "camp": "汉",
+    "name": "袁绍",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 82,
+      "de": 88,
+      "tact": 80,
+      "speed": 36,
+      "demolition": 25
+    },
+    "grow": {
+      "ad": 1.3,
+      "de": 1.63,
+      "tact": 1.05,
+      "speed": 0.57,
+      "demolition": 1.95
+    },
+    "img": "warrior (78).jpeg",
+    "tactics_idx": 15
+  },
+  {
+    "id": 16,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "姜维",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (130).jpeg"
+    ],
+    "attr": {
+      "ad": 92,
+      "de": 89,
+      "tact": 91,
+      "speed": 29,
+      "demolition": 19
+    },
+    "grow": {
+      "ad": 1.61,
+      "de": 1.68,
+      "tact": 1.21,
+      "speed": 0.39,
+      "demolition": 1.36
+    },
+    "img": "warrior (1).png",
+    "tactics_idx": 16
+  },
+  {
+    "id": 17,
+    "cost": 3.5,
+    "camp": "吴",
+    "name": "孙坚",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1042.webp"
+    ],
+    "attr": {
+      "ad": 90,
+      "de": 100,
+      "tact": 72,
+      "speed": 36,
+      "demolition": 20
+    },
+    "grow": {
+      "ad": 1.89,
+      "de": 2.09,
+      "tact": 0.8,
+      "speed": 0.57,
+      "demolition": 2.11
+    },
+    "img": "warrior (13).jpeg",
+    "tactics_idx": 17
+  },
+  {
+    "id": 18,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "张郃",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 91,
+      "de": 95,
+      "tact": 80,
+      "speed": 60,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 1.59,
+      "de": 1.53,
+      "tact": 0.96,
+      "speed": 0.88,
+      "demolition": 1.44
+    },
+    "img": "warrior (90).jpeg",
+    "tactics_idx": 18
+  },
+  {
+    "id": 19,
+    "cost": 3,
+    "camp": "群",
+    "name": "贾诩",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "重步兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 52,
+      "de": 81,
+      "tact": 98,
+      "speed": 34,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 0.96,
+      "de": 1.64,
+      "tact": 2.48,
+      "speed": 0.45,
+      "demolition": 1.44
+    },
+    "img": "warrior (23).jpeg",
+    "tactics_idx": 19
+  },
+  {
+    "id": 20,
+    "cost": 3.5,
+    "camp": "汉",
+    "name": "灵帝",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "1012.webp",
+      "1055.webp"
+    ],
+    "attr": {
+      "ad": 85,
+      "de": 91,
+      "tact": 84,
+      "speed": 65,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 1.48,
+      "de": 1.85,
+      "tact": 1.59,
+      "speed": 0.94,
+      "demolition": 1.12
+    },
+    "img": "warrior (14).jpeg",
+    "tactics_idx": 20
+  },
+  {
+    "id": 21,
+    "cost": 3.5,
+    "camp": "魏",
+    "name": "张辽",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "21.webp",
+      "1002.webp",
+      "1021.webp"
+    ],
+    "attr": {
+      "ad": 91,
+      "de": 94,
+      "tact": 83,
+      "speed": 105,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.21,
+      "de": 2.27,
+      "tact": 1.05,
+      "speed": 2.72,
+      "demolition": 0.29
+    },
+    "img": "21.jpeg",
+    "tactics_idx": 21
+  },
+  {
+    "id": 22,
+    "cost": 3,
+    "camp": "汉",
+    "name": "卢植",
+    "gender": "男",
+    "arms": "骑",
+    "range": 1,
+    "up_arms": [
+      "禁卫",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 108,
+      "de": 132,
+      "tact": 123,
+      "speed": 89,
+      "demolition": 7
+    },
+    "grow": {
+      "ad": 0.75,
+      "de": 1.32,
+      "tact": 0.82,
+      "speed": 1.53,
+      "demolition": 0.67
+    },
+    "img": "warrior (80).jpeg",
+    "tactics_idx": 22
+  },
+  {
+    "id": 23,
+    "cost": 3.5,
+    "camp": "蜀",
+    "name": "赵云",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1013.webp"
+    ],
+    "attr": {
+      "ad": 101,
+      "de": 92,
+      "tact": 78,
+      "speed": 65,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 2.27,
+      "de": 2.23,
+      "tact": 1.12,
+      "speed": 1.14,
+      "demolition": 1.38
+    },
+    "img": "warrior (8).jpeg",
+    "tactics_idx": 23
+  },
+  {
+    "id": 24,
+    "cost": 3.5,
+    "camp": "汉",
+    "name": "吕布",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "弓骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1020.webp"
+    ],
+    "attr": {
+      "ad": 99,
+      "de": 100,
+      "tact": 30,
+      "speed": 100,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.3,
+      "de": 1.89,
+      "tact": 0.3,
+      "speed": 2.02,
+      "demolition": 0.26
+    },
+    "img": "warrior (11).png",
+    "tactics_idx": 24
+  },
+  {
+    "id": 25,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "马云禄",
+    "gender": "女",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1035.webp"
+    ],
+    "attr": {
+      "ad": 89,
+      "de": 78,
+      "tact": 55,
+      "speed": 88,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 1.56,
+      "de": 1.14,
+      "tact": 0.57,
+      "speed": 1.42,
+      "demolition": 0.24
+    },
+    "img": "warrior (96).jpeg",
+    "tactics_idx": 25
+  },
+  {
+    "id": 26,
+    "cost": 2,
+    "camp": "群",
+    "name": "甄洛",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1023.webp"
+    ],
+    "attr": {
+      "ad": 65,
+      "de": 75,
+      "tact": 90,
+      "speed": 42,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 1.31,
+      "de": 1.29,
+      "tact": 0.88,
+      "speed": 0.85,
+      "demolition": 0.94
+    },
+    "img": "warrior (104).jpeg",
+    "tactics_idx": 26
+  },
+  {
+    "id": 27,
+    "cost": 3,
+    "camp": "群",
+    "name": "张宁",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "弩兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "27.webp",
+      "1010.webp"
+    ],
+    "attr": {
+      "ad": 37,
+      "de": 72,
+      "tact": 88,
+      "speed": 47,
+      "demolition": 14
+    },
+    "grow": {
+      "ad": 0.88,
+      "de": 1.7,
+      "tact": 2.38,
+      "speed": 0.71,
+      "demolition": 1.26
+    },
+    "img": "27.jpeg",
+    "tactics_idx": 27
+  },
+  {
+    "id": 28,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "周姬",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (172).jpeg"
+    ],
+    "attr": {
+      "ad": 27,
+      "de": 50,
+      "tact": 85,
+      "speed": 37,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.36,
+      "de": 0.94,
+      "tact": 1.72,
+      "speed": 0.5,
+      "demolition": 0.96
+    },
+    "img": "warrior (100).jpeg",
+    "tactics_idx": 28
+  },
+  {
+    "id": 29,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "孙尚香",
+    "gender": "女",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "1043.webp"
+    ],
+    "attr": {
+      "ad": 90,
+      "de": 77,
+      "tact": 62,
+      "speed": 59,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.7,
+      "de": 1.35,
+      "tact": 0.57,
+      "speed": 0.79,
+      "demolition": 0.72
+    },
+    "img": "warrior (99).jpeg",
+    "tactics_idx": 29
+  },
+  {
+    "id": 30,
+    "cost": 2.5,
+    "camp": "群",
+    "name": "张角",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "1019.webp"
+    ],
+    "attr": {
+      "ad": 21,
+      "de": 67,
+      "tact": 93,
+      "speed": 85,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 0.29,
+      "de": 0.92,
+      "tact": 2.15,
+      "speed": 1.57,
+      "demolition": 0.25
+    },
+    "img": "warrior (85).jpeg",
+    "tactics_idx": 30
+  },
+  {
+    "id": 31,
+    "cost": 2.5,
+    "camp": "群",
+    "name": "貂蝉",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1033.webp",
+      "1048.webp",
+      "1060.webp"
+    ],
+    "attr": {
+      "ad": 75,
+      "de": 72,
+      "tact": 88,
+      "speed": 58,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.27,
+      "de": 1.33,
+      "tact": 1.63,
+      "speed": 0.71,
+      "demolition": 1.73
+    },
+    "img": "warrior (14).png",
+    "tactics_idx": 31
+  },
+  {
+    "id": 32,
+    "cost": 3,
+    "camp": "魏",
+    "name": "关羽",
+    "gender": "男",
+    "arms": "骑",
+    "range": 1,
+    "up_arms": [
+      "重骑兵",
+      "轻骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (141).jpeg"
+    ],
+    "attr": {
+      "ad": 70,
+      "de": 82,
+      "tact": 87,
+      "speed": 68,
+      "demolition": 8
+    },
+    "grow": {
+      "ad": 1.02,
+      "de": 1.44,
+      "tact": 1.53,
+      "speed": 1.09,
+      "demolition": 0.7
+    },
+    "img": "warrior (9).png",
+    "tactics_idx": 32
+  },
+  {
+    "id": 33,
+    "cost": 3,
+    "camp": "魏",
+    "name": "夏侯渊",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "弓骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "33.webp"
+    ],
+    "attr": {
+      "ad": 91,
+      "de": 90,
+      "tact": 66,
+      "speed": 100,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 2,
+      "de": 1.85,
+      "tact": 0.76,
+      "speed": 2.04,
+      "demolition": 0.69
+    },
+    "img": "33.jpeg",
+    "tactics_idx": 33
+  },
+  {
+    "id": 34,
+    "cost": 3,
+    "camp": "魏",
+    "name": "邓艾",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 92,
+      "de": 87,
+      "tact": 89,
+      "speed": 60,
+      "demolition": 24
+    },
+    "grow": {
+      "ad": 1.61,
+      "de": 1.53,
+      "tact": 1.15,
+      "speed": 0.87,
+      "demolition": 1.88
+    },
+    "img": "warrior (42).jpeg",
+    "tactics_idx": 34
+  },
+  {
+    "id": 35,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "诸葛亮",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "弩兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "35.webp"
+    ],
+    "attr": {
+      "ad": 49,
+      "de": 95,
+      "tact": 108,
+      "speed": 22,
+      "demolition": 21
+    },
+    "grow": {
+      "ad": 0.79,
+      "de": 1.67,
+      "tact": 2.86,
+      "speed": 0.39,
+      "demolition": 2.01
+    },
+    "img": "35.jpeg",
+    "tactics_idx": 35
+  },
+  {
+    "id": 36,
+    "cost": 3,
+    "camp": "魏",
+    "name": "司马懿",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (152).jpeg"
+    ],
+    "attr": {
+      "ad": 72,
+      "de": 97,
+      "tact": 98,
+      "speed": 30,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 0.94,
+      "de": 1.85,
+      "tact": 2.3,
+      "speed": 0.39,
+      "demolition": 1.41
+    },
+    "img": "warrior (41).jpeg",
+    "tactics_idx": 36
+  },
+  {
+    "id": 37,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "太史慈",
+    "gender": "男",
+    "arms": "弓",
+    "range": 5,
+    "up_arms": [
+      "弩兵",
+      "弓骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1036.webp"
+    ],
+    "attr": {
+      "ad": 98,
+      "de": 89,
+      "tact": 67,
+      "speed": 65,
+      "demolition": 8
+    },
+    "grow": {
+      "ad": 1.98,
+      "de": 1.8,
+      "tact": 0.62,
+      "speed": 1.05,
+      "demolition": 0.57
+    },
+    "img": "warrior (98).jpeg",
+    "tactics_idx": 37
+  },
+  {
+    "id": 38,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "张姬",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (164).jpeg"
+    ],
+    "attr": {
+      "ad": 94,
+      "de": 81,
+      "tact": 42,
+      "speed": 53,
+      "demolition": 7
+    },
+    "grow": {
+      "ad": 1.77,
+      "de": 1.42,
+      "tact": 0.39,
+      "speed": 0.86,
+      "demolition": 0.45
+    },
+    "img": "warrior (12).png",
+    "tactics_idx": 38
+  },
+  {
+    "id": 39,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "张飞",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1051.webp",
+      "1052.webp"
+    ],
+    "attr": {
+      "ad": 103,
+      "de": 87,
+      "tact": 45,
+      "speed": 71,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 2.67,
+      "de": 1.68,
+      "tact": 0.5,
+      "speed": 1.13,
+      "demolition": 0.96
+    },
+    "img": "39.jpeg",
+    "tactics_idx": 39
+  },
+  {
+    "id": 40,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "关银屏",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "40.webp",
+      "1000.webp",
+      "1028.webp"
+    ],
+    "attr": {
+      "ad": 80,
+      "de": 84,
+      "tact": 63,
+      "speed": 33,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 1.52,
+      "de": 1.85,
+      "tact": 0.63,
+      "speed": 0.43,
+      "demolition": 1.17
+    },
+    "img": "40.jpeg",
+    "tactics_idx": 40
+  },
+  {
+    "id": 41,
+    "cost": 3,
+    "camp": "汉",
+    "name": "潘凤",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 89,
+      "de": 80,
+      "tact": 42,
+      "speed": 85,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 1.41,
+      "de": 1.15,
+      "tact": 0.44,
+      "speed": 1.34,
+      "demolition": 0.24
+    },
+    "img": "warrior (17) (1).jpeg",
+    "tactics_idx": 41
+  },
+  {
+    "id": 42,
+    "cost": 3,
+    "camp": "吴",
+    "name": "甘宁",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "42.webp",
+      "1040.webp"
+    ],
+    "attr": {
+      "ad": 96,
+      "de": 87,
+      "tact": 67,
+      "speed": 46,
+      "demolition": 14
+    },
+    "grow": {
+      "ad": 2.11,
+      "de": 1.92,
+      "tact": 0.78,
+      "speed": 0.67,
+      "demolition": 1.35
+    },
+    "img": "42.jpeg",
+    "tactics_idx": 42
+  },
+  {
+    "id": 43,
+    "cost": 3,
+    "camp": "汉",
+    "name": "华佗",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (162).jpeg"
+    ],
+    "attr": {
+      "ad": 20,
+      "de": 65,
+      "tact": 87,
+      "speed": 35,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.24,
+      "de": 0.77,
+      "tact": 1.61,
+      "speed": 0.56,
+      "demolition": 1.24
+    },
+    "img": "warrior (77).jpeg",
+    "tactics_idx": 43
+  },
+  {
+    "id": 44,
+    "cost": 3,
+    "camp": "汉",
+    "name": "董卓",
+    "gender": "男",
+    "arms": "步",
+    "range": 4,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": "s2",
+    "skin": [
+      "44.webp"
+    ],
+    "attr": {
+      "ad": 91,
+      "de": 100,
+      "tact": 70,
+      "speed": 52,
+      "demolition": 22
+    },
+    "grow": {
+      "ad": 1.81,
+      "de": 2.11,
+      "tact": 1.01,
+      "speed": 0.54,
+      "demolition": 1.73
+    },
+    "img": "44.jpeg",
+    "tactics_idx": 44
+  },
+  {
+    "id": 45,
+    "cost": 3.5,
+    "camp": "群",
+    "name": "吕布",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "长弓兵",
+      "死士"
+    ],
+    "sign": "s2",
+    "skin": [
+      "45.webp",
+      "1034.webp"
+    ],
+    "attr": {
+      "ad": 101,
+      "de": 72,
+      "tact": 29,
+      "speed": 77,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 3.01,
+      "de": 1.87,
+      "tact": 0.37,
+      "speed": 1.42,
+      "demolition": 0.89
+    },
+    "img": "45.jpeg",
+    "tactics_idx": 45
+  },
+  {
+    "id": 46,
+    "cost": 3,
+    "camp": "吴",
+    "name": "陆逊",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "重步兵"
+    ],
+    "sign": "s2",
+    "skin": [
+      "46.webp",
+      "1011.webp",
+      "1027.webp"
+    ],
+    "attr": {
+      "ad": 63,
+      "de": 95,
+      "tact": 95,
+      "speed": 40,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.3,
+      "de": 2.09,
+      "tact": 2.09,
+      "speed": 0.46,
+      "demolition": 1.33
+    },
+    "img": "46.jpeg",
+    "tactics_idx": 46
+  },
+  {
+    "id": 47,
+    "cost": 3,
+    "camp": "魏",
+    "name": "郭嘉",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "死士"
+    ],
+    "sign": "s2",
+    "skin": [
+      "47.webp",
+      "1050.webp"
+    ],
+    "attr": {
+      "ad": 40,
+      "de": 87,
+      "tact": 100,
+      "speed": 78,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 0.76,
+      "de": 1.79,
+      "tact": 2.35,
+      "speed": 1.25,
+      "demolition": 0.16
+    },
+    "img": "47.jpeg",
+    "tactics_idx": 47
+  },
+  {
+    "id": 48,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "庞统",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "重步兵",
+      "弩兵"
+    ],
+    "sign": "s2",
+    "skin": [
+      "48.webp"
+    ],
+    "attr": {
+      "ad": 71,
+      "de": 88,
+      "tact": 98,
+      "speed": 42,
+      "demolition": 20
+    },
+    "grow": {
+      "ad": 1.35,
+      "de": 1.81,
+      "tact": 2.15,
+      "speed": 0.61,
+      "demolition": 1.74
+    },
+    "img": "48.jpeg",
+    "tactics_idx": 48
+  },
+  {
+    "id": 49,
+    "cost": 5.5,
+    "camp": "汉",
+    "name": "十常侍",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 73,
+      "de": 74,
+      "tact": 82,
+      "speed": 78,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.84,
+      "de": 1.86,
+      "tact": 2.05,
+      "speed": 1.03,
+      "demolition": 1.04
+    },
+    "img": "warrior (204).jpeg",
+    "tactics_idx": 49
+  },
+  {
+    "id": 50,
+    "cost": 4,
+    "camp": "群",
+    "name": "颜良&文丑",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "重骑兵",
+      "重步兵"
+    ],
+    "sign": "s3",
+    "skin": [
+      "50.webp"
+    ],
+    "attr": {
+      "ad": 98,
+      "de": 88,
+      "tact": 39,
+      "speed": 85,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 2.57,
+      "de": 1.95,
+      "tact": 0.54,
+      "speed": 1.18,
+      "demolition": 0.2
+    },
+    "img": "50.jpeg",
+    "tactics_idx": 50
+  },
+  {
+    "id": 51,
+    "cost": 3,
+    "camp": "魏",
+    "name": "曹纯",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "s3",
+    "skin": [
+      "51.webp"
+    ],
+    "attr": {
+      "ad": 96,
+      "de": 85,
+      "tact": 68,
+      "speed": 88,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 1.97,
+      "de": 1.75,
+      "tact": 0.99,
+      "speed": 1.41,
+      "demolition": 0.24
+    },
+    "img": "51.jpeg",
+    "tactics_idx": 51
+  },
+  {
+    "id": 52,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "诸葛亮",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "s3",
+    "skin": [
+      "52.webp",
+      "1046.webp"
+    ],
+    "attr": {
+      "ad": 49,
+      "de": 95,
+      "tact": 108,
+      "speed": 55,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 0.79,
+      "de": 1.52,
+      "tact": 2.86,
+      "speed": 0.72,
+      "demolition": 1.05
+    },
+    "img": "52.jpeg",
+    "tactics_idx": 52
+  },
+  {
+    "id": 53,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "步皇后",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": "s3",
+    "skin": [],
+    "attr": {
+      "ad": 70,
+      "de": 78,
+      "tact": 88,
+      "speed": 36,
+      "demolition": 20
+    },
+    "grow": {
+      "ad": 1.22,
+      "de": 1.26,
+      "tact": 1.54,
+      "speed": 0.43,
+      "demolition": 1.43
+    },
+    "img": "warrior (120).jpeg",
+    "tactics_idx": 53
+  },
+  {
+    "id": 54,
+    "cost": 4,
+    "camp": "魏",
+    "name": "荀彧&荀攸",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 36,
+      "de": 88,
+      "tact": 105,
+      "speed": 30,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 0.57,
+      "de": 1.85,
+      "tact": 2.59,
+      "speed": 0.53,
+      "demolition": 1.58
+    },
+    "img": "warrior (114).jpeg",
+    "tactics_idx": 54
+  },
+  {
+    "id": 55,
+    "cost": 3,
+    "camp": "吴",
+    "name": "诸葛恪",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "死士",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 58,
+      "de": 88,
+      "tact": 90,
+      "speed": 50,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 1.02,
+      "de": 1.94,
+      "tact": 1.71,
+      "speed": 0.73,
+      "demolition": 0.87
+    },
+    "img": "warrior (16) (1).jpeg",
+    "tactics_idx": 55
+  },
+  {
+    "id": 56,
+    "cost": 3,
+    "camp": "群",
+    "name": "孟获",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "蛮兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 86,
+      "de": 88,
+      "tact": 34,
+      "speed": 32,
+      "demolition": 14
+    },
+    "grow": {
+      "ad": 1.88,
+      "de": 1.62,
+      "tact": 0.4,
+      "speed": 0.48,
+      "demolition": 1.26
+    },
+    "img": "warrior (21).jpeg",
+    "tactics_idx": 56
+  },
+  {
+    "id": 57,
+    "cost": 3.5,
+    "camp": "蜀",
+    "name": "沙摩柯",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "蛮兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "57.webp"
+    ],
+    "attr": {
+      "ad": 95,
+      "de": 90,
+      "tact": 36,
+      "speed": 71,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 2.61,
+      "de": 1.89,
+      "tact": 0.4,
+      "speed": 1.37,
+      "demolition": 0.78
+    },
+    "img": "57.jpeg",
+    "tactics_idx": 57
+  },
+  {
+    "id": 58,
+    "cost": 2.5,
+    "camp": "群",
+    "name": "祝融夫人",
+    "gender": "女",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "蛮兵",
+      "轻骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1015.webp"
+    ],
+    "attr": {
+      "ad": 88,
+      "de": 81,
+      "tact": 30,
+      "speed": 73,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 1.91,
+      "de": 1.24,
+      "tact": 0.32,
+      "speed": 1.01,
+      "demolition": 0.25
+    },
+    "img": "warrior (84).jpeg",
+    "tactics_idx": 58
+  },
+  {
+    "id": 59,
+    "cost": 3,
+    "camp": "魏",
+    "name": "钟会",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 85,
+      "de": 87,
+      "tact": 91,
+      "speed": 55,
+      "demolition": 11
+    },
+    "grow": {
+      "ad": 1.24,
+      "de": 1.4,
+      "tact": 2.01,
+      "speed": 0.72,
+      "demolition": 0.66
+    },
+    "img": "warrior (112).jpeg",
+    "tactics_idx": 59
+  },
+  {
+    "id": 60,
+    "cost": 3,
+    "camp": "汉",
+    "name": "张机",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1007.webp",
+      "1026.webp"
+    ],
+    "attr": {
+      "ad": 81,
+      "de": 90,
+      "tact": 88,
+      "speed": 55,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 1.17,
+      "de": 1.79,
+      "tact": 1.63,
+      "speed": 0.87,
+      "demolition": 0.85
+    },
+    "img": "warrior (75).jpeg",
+    "tactics_idx": 60
+  },
+  {
+    "id": 61,
+    "cost": 3,
+    "camp": "群",
+    "name": "木鹿大王",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "象兵",
+      "蛮兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 82,
+      "de": 85,
+      "tact": 83,
+      "speed": 75,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 1.8,
+      "de": 1.86,
+      "tact": 1.82,
+      "speed": 1.64,
+      "demolition": 1.44
+    },
+    "img": "warrior (31).jpeg",
+    "tactics_idx": 61
+  },
+  {
+    "id": 62,
+    "cost": 3,
+    "camp": "吴",
+    "name": "孙策",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "重骑兵",
+      "轻骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "62.webp"
+    ],
+    "attr": {
+      "ad": 96,
+      "de": 92,
+      "tact": 72,
+      "speed": 82,
+      "demolition": 6
+    },
+    "grow": {
+      "ad": 2.25,
+      "de": 1.75,
+      "tact": 0.83,
+      "speed": 1.44,
+      "demolition": 0.53
+    },
+    "img": "62.jpeg",
+    "tactics_idx": 62
+  },
+  {
+    "id": 63,
+    "cost": 3,
+    "camp": "魏",
+    "name": "夏侯惇",
+    "gender": "男",
+    "arms": "骑",
+    "range": 1,
+    "up_arms": [
+      "重骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "63.webp"
+    ],
+    "attr": {
+      "ad": 94,
+      "de": 98,
+      "tact": 67,
+      "speed": 90,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.06,
+      "de": 2.3,
+      "tact": 0.67,
+      "speed": 1.58,
+      "demolition": 0.24
+    },
+    "img": "63.jpeg",
+    "tactics_idx": 63
+  },
+  {
+    "id": 64,
+    "cost": 3,
+    "camp": "吴",
+    "name": "陆抗",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "1045.webp"
+    ],
+    "attr": {
+      "ad": 82,
+      "de": 93,
+      "tact": 93,
+      "speed": 43,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 1.07,
+      "de": 1.77,
+      "tact": 2.05,
+      "speed": 0.56,
+      "demolition": 1.4
+    },
+    "img": "warrior (70).jpeg",
+    "tactics_idx": 64
+  },
+  {
+    "id": 65,
+    "cost": 3,
+    "camp": "魏",
+    "name": "典韦",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "65.webp"
+    ],
+    "attr": {
+      "ad": 102,
+      "de": 97,
+      "tact": 33,
+      "speed": 35,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 2.5,
+      "de": 2,
+      "tact": 0.33,
+      "speed": 0.51,
+      "demolition": 1.73
+    },
+    "img": "65.jpeg",
+    "tactics_idx": 65
+  },
+  {
+    "id": 66,
+    "cost": 3.5,
+    "camp": "群",
+    "name": "兀突骨",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "藤甲兵",
+      "蛮兵"
+    ],
+    "sign": null,
+    "skin": [
+      "66.webp"
+    ],
+    "attr": {
+      "ad": 84,
+      "de": 128,
+      "tact": 30,
+      "speed": 32,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 2.01,
+      "de": 1.87,
+      "tact": 0.38,
+      "speed": 0.53,
+      "demolition": 1.49
+    },
+    "img": "66.jpeg",
+    "tactics_idx": 66
+  },
+  {
+    "id": 67,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "黄忠",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "67.webp"
+    ],
+    "attr": {
+      "ad": 94,
+      "de": 99,
+      "tact": 56,
+      "speed": 42,
+      "demolition": 20
+    },
+    "grow": {
+      "ad": 1.79,
+      "de": 2.32,
+      "tact": 0.56,
+      "speed": 0.74,
+      "demolition": 1.74
+    },
+    "img": "67.jpeg",
+    "tactics_idx": 67
+  },
+  {
+    "id": 68,
+    "cost": 3,
+    "camp": "魏",
+    "name": "郝昭",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "1022.webp"
+    ],
+    "attr": {
+      "ad": 83,
+      "de": 92,
+      "tact": 82,
+      "speed": 31,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 1.58,
+      "de": 2.29,
+      "tact": 1.19,
+      "speed": 0.31,
+      "demolition": 1.17
+    },
+    "img": "warrior (39).jpeg",
+    "tactics_idx": 68
+  },
+  {
+    "id": 69,
+    "cost": 3,
+    "camp": "吴",
+    "name": "周泰",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "69.webp",
+      "1032.webp"
+    ],
+    "attr": {
+      "ad": 90,
+      "de": 102,
+      "tact": 61,
+      "speed": 35,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 1.71,
+      "de": 2.25,
+      "tact": 0.61,
+      "speed": 0.51,
+      "demolition": 1.31
+    },
+    "img": "69.jpeg",
+    "tactics_idx": 69
+  },
+  {
+    "id": 70,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "徐庶",
+    "gender": "男",
+    "arms": "骑",
+    "range": 1,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "70.webp",
+      "1017.webp"
+    ],
+    "attr": {
+      "ad": 80,
+      "de": 90,
+      "tact": 97,
+      "speed": 88,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 1.15,
+      "de": 1.58,
+      "tact": 2.13,
+      "speed": 1.28,
+      "demolition": 0.28
+    },
+    "img": "70.jpeg",
+    "tactics_idx": 70
+  },
+  {
+    "id": 71,
+    "cost": 3.5,
+    "camp": "吴",
+    "name": "小乔＆大乔",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (135).jpeg"
+    ],
+    "attr": {
+      "ad": 80,
+      "de": 50,
+      "tact": 88,
+      "speed": 31,
+      "demolition": 30
+    },
+    "grow": {
+      "ad": 1.14,
+      "de": 0.88,
+      "tact": 1.55,
+      "speed": 0.5,
+      "demolition": 2.88
+    },
+    "img": "warrior (12).jpeg",
+    "tactics_idx": 71
+  },
+  {
+    "id": 72,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "司马懿",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "弓骑兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 61,
+      "de": 72,
+      "tact": 90,
+      "speed": 85,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 0.82,
+      "de": 0.8,
+      "tact": 1.31,
+      "speed": 0.95,
+      "demolition": 0.14
+    },
+    "img": "warrior (117).jpeg",
+    "tactics_idx": 72
+  },
+  {
+    "id": 73,
+    "cost": 3,
+    "camp": "汉",
+    "name": "朱儁",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "73.webp"
+    ],
+    "attr": {
+      "ad": 89,
+      "de": 88,
+      "tact": 77,
+      "speed": 52,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 1.77,
+      "de": 1.75,
+      "tact": 1.11,
+      "speed": 0.75,
+      "demolition": 0.85
+    },
+    "img": "73.jpeg",
+    "tactics_idx": 73
+  },
+  {
+    "id": 74,
+    "cost": 2.5,
+    "camp": "群",
+    "name": "张宝",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 69,
+      "de": 78,
+      "tact": 80,
+      "speed": 50,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 1.31,
+      "tact": 1.88,
+      "speed": 0.75,
+      "demolition": 0.91
+    },
+    "img": "warrior (17).jpeg",
+    "tactics_idx": 74
+  },
+  {
+    "id": 75,
+    "cost": 3,
+    "camp": "群",
+    "name": "张梁",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 81,
+      "de": 85,
+      "tact": 55,
+      "speed": 32,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 1.77,
+      "de": 2,
+      "tact": 0.73,
+      "speed": 0.54,
+      "demolition": 1.11
+    },
+    "img": "warrior (20).jpeg",
+    "tactics_idx": 75
+  },
+  {
+    "id": 76,
+    "cost": 3,
+    "camp": "群",
+    "name": "陈宫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "76.webp"
+    ],
+    "attr": {
+      "ad": 60,
+      "de": 82,
+      "tact": 95,
+      "speed": 60,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 0.9,
+      "de": 1.8,
+      "tact": 2.4,
+      "speed": 1.01,
+      "demolition": 0.72
+    },
+    "img": "76.jpeg",
+    "tactics_idx": 76
+  },
+  {
+    "id": 77,
+    "cost": 3,
+    "camp": "群",
+    "name": "轲比能",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "弓骑兵",
+      "重骑兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 89,
+      "de": 84,
+      "tact": 52,
+      "speed": 85,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 1.95,
+      "de": 1.7,
+      "tact": 0.87,
+      "speed": 1.72,
+      "demolition": 0.28
+    },
+    "img": "warrior (30).jpeg",
+    "tactics_idx": 77
+  },
+  {
+    "id": 78,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "法正",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "78.webp"
+    ],
+    "attr": {
+      "ad": 60,
+      "de": 85,
+      "tact": 99,
+      "speed": 91,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 0.78,
+      "de": 1.356,
+      "tact": 2.18,
+      "speed": 1.46,
+      "demolition": 0.32
+    },
+    "img": "78.jpeg",
+    "tactics_idx": 78
+  },
+  {
+    "id": 79,
+    "cost": 3,
+    "camp": "魏",
+    "name": "荀攸",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "warrior (173).jpeg"
+    ],
+    "attr": {
+      "ad": 45,
+      "de": 83,
+      "tact": 98,
+      "speed": 32,
+      "demolition": 19
+    },
+    "grow": {
+      "ad": 0.52,
+      "de": 1.46,
+      "tact": 2.16,
+      "speed": 0.47,
+      "demolition": 1.66
+    },
+    "img": "warrior (37).jpeg",
+    "tactics_idx": 79
+  },
+  {
+    "id": 80,
+    "cost": 3,
+    "camp": "魏",
+    "name": "许褚",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "warrior (144).jpeg"
+    ],
+    "attr": {
+      "ad": 98,
+      "de": 88,
+      "tact": 45,
+      "speed": 39,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 2.42,
+      "de": 1.37,
+      "tact": 0.45,
+      "speed": 0.51,
+      "demolition": 1.48
+    },
+    "img": "warrior (40).jpeg",
+    "tactics_idx": 80
+  },
+  {
+    "id": 81,
+    "cost": 3,
+    "camp": "群",
+    "name": "张郃",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "81.webp"
+    ],
+    "attr": {
+      "ad": 93,
+      "de": 88,
+      "tact": 68,
+      "speed": 88,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 1.88,
+      "de": 1.78,
+      "tact": 1.02,
+      "speed": 1.32,
+      "demolition": 0.35
+    },
+    "img": "81.jpeg",
+    "tactics_idx": 81
+  },
+  {
+    "id": 82,
+    "cost": 2.5,
+    "camp": "群",
+    "name": "董白",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": "xp",
+    "skin": [
+      "82.webp"
+    ],
+    "attr": {
+      "ad": 48,
+      "de": 83,
+      "tact": 86,
+      "speed": 62,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.51,
+      "de": 1.4,
+      "tact": 1.59,
+      "speed": 0.76,
+      "demolition": 1.11
+    },
+    "img": "82.jpeg",
+    "tactics_idx": 82
+  },
+  {
+    "id": 83,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "王异",
+    "gender": "女",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "83.webp"
+    ],
+    "attr": {
+      "ad": 88,
+      "de": 52,
+      "tact": 90,
+      "speed": 53,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.42,
+      "de": 0.84,
+      "tact": 1.7,
+      "speed": 0.86,
+      "demolition": 0.72
+    },
+    "img": "83.jpeg",
+    "tactics_idx": 83
+  },
+  {
+    "id": 84,
+    "cost": 3,
+    "camp": "群",
+    "name": "吕姬",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "84.webp"
+    ],
+    "attr": {
+      "ad": 85,
+      "de": 74,
+      "tact": 51,
+      "speed": 35,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 1.86,
+      "de": 1.49,
+      "tact": 0.59,
+      "speed": 0.53,
+      "demolition": 1.21
+    },
+    "img": "84.jpeg",
+    "tactics_idx": 84
+  },
+  {
+    "id": 85,
+    "cost": 2.5,
+    "camp": "群",
+    "name": "李儒",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "85.webp"
+    ],
+    "attr": {
+      "ad": 42,
+      "de": 82,
+      "tact": 94,
+      "speed": 59,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.45,
+      "de": 1.52,
+      "tact": 2.19,
+      "speed": 0.91,
+      "demolition": 0.99
+    },
+    "img": "85.jpeg",
+    "tactics_idx": 85
+  },
+  {
+    "id": 86,
+    "cost": 3,
+    "camp": "魏",
+    "name": "徐晃",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "重骑兵",
+      "轻骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "86.webp"
+    ],
+    "attr": {
+      "ad": 95,
+      "de": 84,
+      "tact": 89,
+      "speed": 95,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 2.09,
+      "de": 1.73,
+      "tact": 1.16,
+      "speed": 1.95,
+      "demolition": 0.39
+    },
+    "img": "86.jpeg",
+    "tactics_idx": 86
+  },
+  {
+    "id": 87,
+    "cost": 3,
+    "camp": "群",
+    "name": "于吉",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 40,
+      "de": 88,
+      "tact": 94,
+      "speed": 45,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.46,
+      "de": 1.78,
+      "tact": 2.22,
+      "speed": 0.76,
+      "demolition": 1.11
+    },
+    "img": "warrior (14) (1).jpeg",
+    "tactics_idx": 87
+  },
+  {
+    "id": 88,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "关羽",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "88.webp",
+      "1038.webp",
+      "1058.webp"
+    ],
+    "attr": {
+      "ad": 102,
+      "de": 90,
+      "tact": 83,
+      "speed": 95,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 2.54,
+      "de": 1.58,
+      "tact": 1.08,
+      "speed": 1.81,
+      "demolition": 0.44
+    },
+    "img": "88.jpeg",
+    "tactics_idx": 88
+  },
+  {
+    "id": 89,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "马岱",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "89.webp",
+      "1016.webp"
+    ],
+    "attr": {
+      "ad": 92,
+      "de": 86,
+      "tact": 72,
+      "speed": 88,
+      "demolition": 6
+    },
+    "grow": {
+      "ad": 2.03,
+      "de": 1.77,
+      "tact": 0.94,
+      "speed": 1.41,
+      "demolition": 0.47
+    },
+    "img": "89.jpeg",
+    "tactics_idx": 89
+  },
+  {
+    "id": 90,
+    "cost": 3,
+    "camp": "吴",
+    "name": "凌统",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 85,
+      "de": 94,
+      "tact": 70,
+      "speed": 62,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 1.75,
+      "de": 2.07,
+      "tact": 0.91,
+      "speed": 0.9,
+      "demolition": 1.05
+    },
+    "img": "warrior (63).jpeg",
+    "tactics_idx": 90
+  },
+  {
+    "id": 91,
+    "cost": 3,
+    "camp": "汉",
+    "name": "皇甫嵩",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "91.webp",
+      "1014.webp"
+    ],
+    "attr": {
+      "ad": 92,
+      "de": 75,
+      "tact": 88,
+      "speed": 47,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 1.83,
+      "de": 1.19,
+      "tact": 1.75,
+      "speed": 0.62,
+      "demolition": 1.39
+    },
+    "img": "91.jpeg",
+    "tactics_idx": 91
+  },
+  {
+    "id": 92,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "严颜",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "重骑兵",
+      "轻骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "92.webp"
+    ],
+    "attr": {
+      "ad": 83,
+      "de": 97,
+      "tact": 68,
+      "speed": 84,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 1.71,
+      "de": 2.14,
+      "tact": 0.89,
+      "speed": 1.47,
+      "demolition": 0.39
+    },
+    "img": "92.jpeg",
+    "tactics_idx": 92
+  },
+  {
+    "id": 93,
+    "cost": 3,
+    "camp": "魏",
+    "name": "曹仁",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 88,
+      "de": 96,
+      "tact": 74,
+      "speed": 57,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 1.81,
+      "de": 2.26,
+      "tact": 0.74,
+      "speed": 0.83,
+      "demolition": 1.02
+    },
+    "img": "warrior (36).jpeg",
+    "tactics_idx": 93
+  },
+  {
+    "id": 94,
+    "cost": 3,
+    "camp": "吴",
+    "name": "黄盖",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "94.webp"
+    ],
+    "attr": {
+      "ad": 85,
+      "de": 79,
+      "tact": 69,
+      "speed": 50,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.8,
+      "de": 2.16,
+      "tact": 1.49,
+      "speed": 0.61,
+      "demolition": 1.19
+    },
+    "img": "94.jpeg",
+    "tactics_idx": 94
+  },
+  {
+    "id": 95,
+    "cost": 3,
+    "camp": "群",
+    "name": "张绣",
+    "gender": "男",
+    "arms": "骑",
+    "range": 1,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "95.webp"
+    ],
+    "attr": {
+      "ad": 90,
+      "de": 85,
+      "tact": 68,
+      "speed": 85,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 2.13,
+      "de": 1.72,
+      "tact": 0.79,
+      "speed": 1.42,
+      "demolition": 0.23
+    },
+    "img": "95.jpeg",
+    "tactics_idx": 95
+  },
+  {
+    "id": 96,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "大乔",
+    "gender": "女",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "长枪兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [
+      "96.webp",
+      "1024.webp",
+      "1057.webp"
+    ],
+    "attr": {
+      "ad": 44,
+      "de": 83,
+      "tact": 84,
+      "speed": 46,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 0.59,
+      "de": 1.56,
+      "tact": 1.7,
+      "speed": 0.68,
+      "demolition": 1.64
+    },
+    "img": "96.jpeg",
+    "tactics_idx": 96
+  },
+  {
+    "id": 97,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "魏延",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [
+      "97.webp"
+    ],
+    "attr": {
+      "ad": 93,
+      "de": 90,
+      "tact": 69,
+      "speed": 50,
+      "demolition": 14
+    },
+    "grow": {
+      "ad": 1.91,
+      "de": 1.71,
+      "tact": 1.11,
+      "speed": 0.8,
+      "demolition": 1.1
+    },
+    "img": "97.jpeg",
+    "tactics_idx": 97
+  },
+  {
+    "id": 98,
+    "cost": 3,
+    "camp": "魏",
+    "name": "贾诩",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "98.webp",
+      "1031.webp"
+    ],
+    "attr": {
+      "ad": 48,
+      "de": 93,
+      "tact": 101,
+      "speed": 40,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.77,
+      "de": 1.77,
+      "tact": 2.38,
+      "speed": 0.7,
+      "demolition": 1.05
+    },
+    "img": "98.jpeg",
+    "tactics_idx": 98
+  },
+  {
+    "id": 99,
+    "cost": 3,
+    "camp": "群",
+    "name": "庞德",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "99.webp"
+    ],
+    "attr": {
+      "ad": 94,
+      "de": 86,
+      "tact": 70,
+      "speed": 90,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.22,
+      "de": 2.03,
+      "tact": 0.79,
+      "speed": 1.35,
+      "demolition": 0.24
+    },
+    "img": "99.jpeg",
+    "tactics_idx": 99
+  },
+  {
+    "id": 100,
+    "cost": 2,
+    "camp": "魏",
+    "name": "卞夫人",
+    "gender": "女",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "100.webp"
+    ],
+    "attr": {
+      "ad": 35,
+      "de": 78,
+      "tact": 87,
+      "speed": 88,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 0.44,
+      "de": 0.97,
+      "tact": 1.41,
+      "speed": 1.09,
+      "demolition": 0.3
+    },
+    "img": "100.jpeg",
+    "tactics_idx": 100
+  },
+  {
+    "id": 101,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "王朗",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 80,
+      "de": 80,
+      "tact": 96,
+      "speed": 60,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 1.07,
+      "de": 1.29,
+      "tact": 2.07,
+      "speed": 1.05,
+      "demolition": 0.72
+    },
+    "img": "warrior (87).jpeg",
+    "tactics_idx": 101
+  },
+  {
+    "id": 102,
+    "cost": 4,
+    "camp": "蜀",
+    "name": "关兴&张苞",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "warrior.jpeg"
+    ],
+    "attr": {
+      "ad": 101,
+      "de": 92,
+      "tact": 55,
+      "speed": 30,
+      "demolition": 23
+    },
+    "grow": {
+      "ad": 2.31,
+      "de": 1.94,
+      "tact": 0.66,
+      "speed": 0.58,
+      "demolition": 1.91
+    },
+    "img": "warrior (6).png",
+    "tactics_idx": 102
+  },
+  {
+    "id": 103,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "郭皇后",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 61,
+      "de": 77,
+      "tact": 92,
+      "speed": 72,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.65,
+      "de": 1.35,
+      "tact": 1.61,
+      "speed": 0.96,
+      "demolition": 0.86
+    },
+    "img": "warrior (10).png",
+    "tactics_idx": 103
+  },
+  {
+    "id": 104,
+    "cost": 3,
+    "camp": "群",
+    "name": "高顺",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "104.webp"
+    ],
+    "attr": {
+      "ad": 92,
+      "de": 87,
+      "tact": 56,
+      "speed": 91,
+      "demolition": 8
+    },
+    "grow": {
+      "ad": 2.02,
+      "de": 1.76,
+      "tact": 0.84,
+      "speed": 1.52,
+      "demolition": 0.72
+    },
+    "img": "104.jpeg",
+    "tactics_idx": 104
+  },
+  {
+    "id": 105,
+    "cost": 3,
+    "camp": "汉",
+    "name": "刘表",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 68,
+      "de": 86,
+      "tact": 88,
+      "speed": 58,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.98,
+      "de": 1.71,
+      "tact": 1.87,
+      "speed": 0.76,
+      "demolition": 0.71
+    },
+    "img": "warrior (73).jpeg",
+    "tactics_idx": 105
+  },
+  {
+    "id": 106,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "夏侯霸",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 88,
+      "de": 87,
+      "tact": 68,
+      "speed": 45,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.81,
+      "de": 1.79,
+      "tact": 0.99,
+      "speed": 0.66,
+      "demolition": 1.33
+    },
+    "img": "warrior (50).jpeg",
+    "tactics_idx": 106
+  },
+  {
+    "id": 107,
+    "cost": 3.5,
+    "camp": "群",
+    "name": "华雄",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "107.webp"
+    ],
+    "attr": {
+      "ad": 93,
+      "de": 1.91,
+      "tact": 42,
+      "speed": 77,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.42,
+      "de": 1.91,
+      "tact": 0.62,
+      "speed": 1.56,
+      "demolition": 0.3
+    },
+    "img": "107.jpeg",
+    "tactics_idx": 107
+  },
+  {
+    "id": 108,
+    "cost": 3,
+    "camp": "吴",
+    "name": "张昭",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "108.webp"
+    ],
+    "attr": {
+      "ad": 35,
+      "de": 96,
+      "tact": 99,
+      "speed": 65,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.35,
+      "de": 1.83,
+      "tact": 2.18,
+      "speed": 0.95,
+      "demolition": 0.6
+    },
+    "img": "108.jpeg",
+    "tactics_idx": 108
+  },
+  {
+    "id": 109,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "曹植",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "109.webp"
+    ],
+    "attr": {
+      "ad": 46,
+      "de": 80,
+      "tact": 94,
+      "speed": 76,
+      "demolition": 6
+    },
+    "grow": {
+      "ad": 0.55,
+      "de": 1.51,
+      "tact": 2.03,
+      "speed": 1.12,
+      "demolition": 0.38
+    },
+    "img": "109.jpeg",
+    "tactics_idx": 109
+  },
+  {
+    "id": 110,
+    "cost": 3,
+    "camp": "吴",
+    "name": "孙鲁班",
+    "gender": "女",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "死士",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 70,
+      "de": 82,
+      "tact": 87,
+      "speed": 68,
+      "demolition": 8
+    },
+    "grow": {
+      "ad": 1.02,
+      "de": 1.44,
+      "tact": 1.53,
+      "speed": 1.09,
+      "demolition": 0.7
+    },
+    "img": "warrior (8).png",
+    "tactics_idx": 110
+  },
+  {
+    "id": 111,
+    "cost": 3,
+    "camp": "吴",
+    "name": "程普",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 85,
+      "de": 90,
+      "tact": 83,
+      "speed": 43,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 1.24,
+      "de": 2.12,
+      "tact": 1.33,
+      "speed": 0.56,
+      "demolition": 1.37
+    },
+    "img": "warrior (67).jpeg",
+    "tactics_idx": 111
+  },
+  {
+    "id": 112,
+    "cost": 3,
+    "camp": "魏",
+    "name": "曹彰",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "112.webp"
+    ],
+    "attr": {
+      "ad": 98,
+      "de": 91,
+      "tact": 65,
+      "speed": 96,
+      "demolition": 6
+    },
+    "grow": {
+      "ad": 2.16,
+      "de": 1.87,
+      "tact": 0.65,
+      "speed": 1.68,
+      "demolition": 0.42
+    },
+    "img": "112.jpeg",
+    "tactics_idx": 112
+  },
+  {
+    "id": 113,
+    "cost": 3.5,
+    "camp": "群",
+    "name": "袁绍",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "113.webp"
+    ],
+    "attr": {
+      "ad": 88,
+      "de": 79,
+      "tact": 83,
+      "speed": 67,
+      "demolition": 11
+    },
+    "grow": {
+      "ad": 1.79,
+      "de": 1.15,
+      "tact": 1.53,
+      "speed": 1.23,
+      "demolition": 0.97
+    },
+    "img": "113.jpeg",
+    "tactics_idx": 113
+  },
+  {
+    "id": 114,
+    "cost": 3,
+    "camp": "吴",
+    "name": "蒋钦",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "114.webp"
+    ],
+    "attr": {
+      "ad": 89,
+      "de": 82,
+      "tact": 60,
+      "speed": 69,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.83,
+      "de": 1.69,
+      "tact": 0.96,
+      "speed": 1.11,
+      "demolition": 0.63
+    },
+    "img": "114.jpeg",
+    "tactics_idx": 114
+  },
+  {
+    "id": 115,
+    "cost": 3,
+    "camp": "群",
+    "name": "公孙瓒",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "弓骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "115.webp",
+      "1025.webp"
+    ],
+    "attr": {
+      "ad": 93,
+      "de": 85,
+      "tact": 46,
+      "speed": 100,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.2,
+      "de": 1.86,
+      "tact": 0.69,
+      "speed": 2.02,
+      "demolition": 0.27
+    },
+    "img": "115.jpeg",
+    "tactics_idx": 115
+  },
+  {
+    "id": 116,
+    "cost": 3,
+    "camp": "魏",
+    "name": "乐进",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "116.webp",
+      "1053.webp"
+    ],
+    "attr": {
+      "ad": 96,
+      "de": 87,
+      "tact": 67,
+      "speed": 46,
+      "demolition": 14
+    },
+    "grow": {
+      "ad": 2.13,
+      "de": 1.95,
+      "tact": 0.73,
+      "speed": 0.64,
+      "demolition": 1.21
+    },
+    "img": "116.jpeg",
+    "tactics_idx": 116
+  },
+  {
+    "id": 117,
+    "cost": 3,
+    "camp": "群",
+    "name": "田丰",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "117.webp"
+    ],
+    "attr": {
+      "ad": 59,
+      "de": 87,
+      "tact": 95,
+      "speed": 92,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 0.68,
+      "de": 1.55,
+      "tact": 2.23,
+      "speed": 1.52,
+      "demolition": 0.31
+    },
+    "img": "117.jpeg",
+    "tactics_idx": 117
+  },
+  {
+    "id": 118,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "周仓",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "118.webp"
+    ],
+    "attr": {
+      "ad": 89,
+      "de": 88,
+      "tact": 73,
+      "speed": 48,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.81,
+      "de": 1.8,
+      "tact": 0.89,
+      "speed": 0.77,
+      "demolition": 1.32
+    },
+    "img": "118.jpeg",
+    "tactics_idx": 118
+  },
+  {
+    "id": 119,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "小乔",
+    "gender": "女",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "119.webp"
+    ],
+    "attr": {
+      "ad": 36,
+      "de": 60,
+      "tact": 90,
+      "speed": 50,
+      "demolition": 11
+    },
+    "grow": {
+      "ad": 0.73,
+      "de": 1.21,
+      "tact": 1.64,
+      "speed": 0.67,
+      "demolition": 0.7
+    },
+    "img": "119.jpeg",
+    "tactics_idx": 119
+  },
+  {
+    "id": 120,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "王允",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "120.webp"
+    ],
+    "attr": {
+      "ad": 81,
+      "de": 94,
+      "tact": 93,
+      "speed": 58,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 0.91,
+      "de": 1.33,
+      "tact": 1.97,
+      "speed": 0.82,
+      "demolition": 0.72
+    },
+    "img": "120.jpeg",
+    "tactics_idx": 120
+  },
+  {
+    "id": 121,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "刘禅",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "121.webp"
+    ],
+    "attr": {
+      "ad": 51,
+      "de": 74,
+      "tact": 83,
+      "speed": 32,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 0.69,
+      "de": 1.51,
+      "tact": 1.29,
+      "speed": 0.56,
+      "demolition": 1.25
+    },
+    "img": "121.jpeg",
+    "tactics_idx": 121
+  },
+  {
+    "id": 122,
+    "cost": 3.5,
+    "camp": "晋",
+    "name": "杜预",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [
+      "122.webp"
+    ],
+    "attr": {
+      "ad": 84,
+      "de": 86,
+      "tact": 95,
+      "speed": 50,
+      "demolition": 6
+    },
+    "grow": {
+      "ad": 1.55,
+      "de": 1.58,
+      "tact": 2.29,
+      "speed": 0.92,
+      "demolition": 0.53
+    },
+    "img": "122.jpeg",
+    "tactics_idx": 122
+  },
+  {
+    "id": 123,
+    "cost": 3.5,
+    "camp": "晋",
+    "name": "司马炎",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [
+      "123.webp"
+    ],
+    "attr": {
+      "ad": 69,
+      "de": 89,
+      "tact": 88,
+      "speed": 42,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 1.01,
+      "de": 1.98,
+      "tact": 2.12,
+      "speed": 0.84,
+      "demolition": 1.31
+    },
+    "img": "123.jpeg",
+    "tactics_idx": 123
+  },
+  {
+    "id": 124,
+    "cost": 3,
+    "camp": "晋",
+    "name": "卫瓘",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "124.webp",
+      "1030.webp"
+    ],
+    "attr": {
+      "ad": 88,
+      "de": 84,
+      "tact": 85,
+      "speed": 52,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 1.62,
+      "de": 1.55,
+      "tact": 1.57,
+      "speed": 0.78,
+      "demolition": 1.35
+    },
+    "img": "124.jpeg",
+    "tactics_idx": 124
+  },
+  {
+    "id": 125,
+    "cost": 3,
+    "camp": "晋",
+    "name": "司马师",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "125.webp"
+    ],
+    "attr": {
+      "ad": 78,
+      "de": 90,
+      "tact": 94,
+      "speed": 85,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 1.17,
+      "de": 1.66,
+      "tact": 2.22,
+      "speed": 1.42,
+      "demolition": 0.45
+    },
+    "img": "125.jpeg",
+    "tactics_idx": 125
+  },
+  {
+    "id": 126,
+    "cost": 3,
+    "camp": "晋",
+    "name": "司马昭",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 82,
+      "de": 83,
+      "tact": 91,
+      "speed": 92,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 1.23,
+      "de": 1.68,
+      "tact": 1.99,
+      "speed": 1.54,
+      "demolition": 0.45
+    },
+    "img": "warrior (145).jpeg",
+    "tactics_idx": 126
+  },
+  {
+    "id": 127,
+    "cost": 3.5,
+    "camp": "晋",
+    "name": "文鸯",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "127.webp"
+    ],
+    "attr": {
+      "ad": 105,
+      "de": 85,
+      "tact": 25,
+      "speed": 99,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 2.48,
+      "de": 2.05,
+      "tact": 0.38,
+      "speed": 2,
+      "demolition": 0.27
+    },
+    "img": "127.jpeg",
+    "tactics_idx": 127
+  },
+  {
+    "id": 128,
+    "cost": 2.5,
+    "camp": "晋",
+    "name": "王元姬",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 69,
+      "de": 67,
+      "tact": 89,
+      "speed": 66,
+      "demolition": 11
+    },
+    "grow": {
+      "ad": 0.84,
+      "de": 1.03,
+      "tact": 1.65,
+      "speed": 0.91,
+      "demolition": 1.12
+    },
+    "img": "warrior (150).jpeg",
+    "tactics_idx": 128
+  },
+  {
+    "id": 129,
+    "cost": 3,
+    "camp": "晋",
+    "name": "羊祜",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "129.webp"
+    ],
+    "attr": {
+      "ad": 51,
+      "de": 85,
+      "tact": 81,
+      "speed": 35,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 1.03,
+      "de": 1.86,
+      "tact": 2.01,
+      "speed": 0.65,
+      "demolition": 1.43
+    },
+    "img": "129.jpeg",
+    "tactics_idx": 129
+  },
+  {
+    "id": 130,
+    "cost": 2.5,
+    "camp": "晋",
+    "name": "贾充",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": "xp",
+    "skin": [
+      "130.webp"
+    ],
+    "attr": {
+      "ad": 43,
+      "de": 81,
+      "tact": 97,
+      "speed": 38,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 0.59,
+      "de": 1.5,
+      "tact": 2.1,
+      "speed": 0.59,
+      "demolition": 1.17
+    },
+    "img": "130.jpeg",
+    "tactics_idx": 130
+  },
+  {
+    "id": 131,
+    "cost": 3,
+    "camp": "吴",
+    "name": "鲁肃",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "131.webp"
+    ],
+    "attr": {
+      "ad": 78,
+      "de": 91,
+      "tact": 90,
+      "speed": 42,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 1.03,
+      "de": 1.76,
+      "tact": 2.09,
+      "speed": 0.53,
+      "demolition": 1.7
+    },
+    "img": "131.jpeg",
+    "tactics_idx": 131
+  },
+  {
+    "id": 132,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "许劭",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 61,
+      "de": 88,
+      "tact": 86,
+      "speed": 55,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.62,
+      "de": 1.4,
+      "tact": 1.8,
+      "speed": 0.88,
+      "demolition": 0.6
+    },
+    "img": "warrior (175).jpeg",
+    "tactics_idx": 132
+  },
+  {
+    "id": 133,
+    "cost": 3,
+    "camp": "群",
+    "name": "沮授",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [
+      "133.webp"
+    ],
+    "attr": {
+      "ad": 78,
+      "de": 91,
+      "tact": 90,
+      "speed": 42,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 1.03,
+      "de": 1.76,
+      "tact": 2.09,
+      "speed": 0.53,
+      "demolition": 1.7
+    },
+    "img": "133.jpeg",
+    "tactics_idx": 133
+  },
+  {
+    "id": 134,
+    "cost": 3.5,
+    "camp": "吴",
+    "name": "周瑜",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "134.webp"
+    ],
+    "attr": {
+      "ad": 67,
+      "de": 86,
+      "tact": 107,
+      "speed": 50,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 0.98,
+      "de": 2.07,
+      "tact": 2.48,
+      "speed": 0.44,
+      "demolition": 1.7
+    },
+    "img": "134.jpeg",
+    "tactics_idx": 134
+  },
+  {
+    "id": 135,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "王昭君",
+    "gender": "女",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 45,
+      "de": 79,
+      "tact": 93,
+      "speed": 75,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 0.6,
+      "de": 1.34,
+      "tact": 1.58,
+      "speed": 0.99,
+      "demolition": 0.26
+    },
+    "img": "warrior (116).jpeg",
+    "tactics_idx": 135
+  },
+  {
+    "id": 136,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "阴丽华",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "长弓兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 50,
+      "de": 74,
+      "tact": 83,
+      "speed": 44,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 0.73,
+      "de": 1.39,
+      "tact": 1.48,
+      "speed": 0.66,
+      "demolition": 0.68
+    },
+    "img": "warrior (163).jpeg",
+    "tactics_idx": 136
+  },
+  {
+    "id": 137,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "卫子夫",
+    "gender": "女",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 68,
+      "de": 76,
+      "tact": 85,
+      "speed": 38,
+      "demolition": 22
+    },
+    "grow": {
+      "ad": 0.91,
+      "de": 1.48,
+      "tact": 1.75,
+      "speed": 0.42,
+      "demolition": 1.52
+    },
+    "img": "warrior (191).jpeg",
+    "tactics_idx": 137
+  },
+  {
+    "id": 138,
+    "cost": 3,
+    "camp": "群",
+    "name": "马腾",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [
+      "138.webp"
+    ],
+    "attr": {
+      "ad": 80,
+      "de": 94,
+      "tact": 62,
+      "speed": 95,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 1.9,
+      "de": 1.8,
+      "tact": 0.72,
+      "speed": 1.56,
+      "demolition": 0.4
+    },
+    "img": "138.jpeg",
+    "tactics_idx": 138
+  },
+  {
+    "id": 139,
+    "cost": 3,
+    "camp": "魏",
+    "name": "程昱",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "死士"
+    ],
+    "sign": "xp",
+    "skin": [
+      "139.webp"
+    ],
+    "attr": {
+      "ad": 60,
+      "de": 96,
+      "tact": 95,
+      "speed": 45,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.94,
+      "de": 1.92,
+      "tact": 2.21,
+      "speed": 0.83,
+      "demolition": 0.72
+    },
+    "img": "139.jpeg",
+    "tactics_idx": 139
+  },
+  {
+    "id": 140,
+    "cost": 3,
+    "camp": "吴",
+    "name": "丁奉",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "140.webp"
+    ],
+    "attr": {
+      "ad": 93,
+      "de": 80,
+      "tact": 60,
+      "speed": 52,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.95,
+      "de": 1.58,
+      "tact": 1.02,
+      "speed": 0.7,
+      "demolition": 1.5
+    },
+    "img": "140.jpeg",
+    "tactics_idx": 140
+  },
+  {
+    "id": 141,
+    "cost": 3.5,
+    "camp": "群",
+    "name": "袁术",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [
+      "141.webp"
+    ],
+    "attr": {
+      "ad": 68,
+      "de": 98,
+      "tact": 50,
+      "speed": 38,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 1.35,
+      "de": 2.12,
+      "tact": 0.67,
+      "speed": 0.88,
+      "demolition": 1.42
+    },
+    "img": "141.jpeg",
+    "tactics_idx": 141
+  },
+  {
+    "id": 142,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "陆绩",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 58,
+      "de": 67,
+      "tact": 87,
+      "speed": 60,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 0.56,
+      "de": 1.29,
+      "tact": 1.75,
+      "speed": 0.82,
+      "demolition": 0.83
+    },
+    "img": "warrior (195).jpeg",
+    "tactics_idx": 142
+  },
+  {
+    "id": 143,
+    "cost": 3,
+    "camp": "吴",
+    "name": "陆逊",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "143.webp"
+    ],
+    "attr": {
+      "ad": 85,
+      "de": 82,
+      "tact": 96,
+      "speed": 55,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 1.13,
+      "de": 2.24,
+      "tact": 2.11,
+      "speed": 0.9,
+      "demolition": 1.13
+    },
+    "img": "143.jpeg",
+    "tactics_idx": 143
+  },
+  {
+    "id": 144,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "马良",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "144.webp"
+    ],
+    "attr": {
+      "ad": 46,
+      "de": 80,
+      "tact": 87,
+      "speed": 40,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 0.76,
+      "de": 1.7,
+      "tact": 1.71,
+      "speed": 0.57,
+      "demolition": 1.39
+    },
+    "img": "144.jpeg",
+    "tactics_idx": 144
+  },
+  {
+    "id": 145,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "陈到",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 86,
+      "de": 70,
+      "tact": 86,
+      "speed": 41,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 2.36,
+      "de": 1.75,
+      "tact": 1.2,
+      "speed": 0.74,
+      "demolition": 1.12
+    },
+    "img": "warrior (19) (1).jpeg",
+    "tactics_idx": 152
+  },
+  {
+    "id": 146,
+    "cost": 3,
+    "camp": "魏",
+    "name": "于禁",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 85,
+      "de": 90,
+      "tact": 62,
+      "speed": 43,
+      "demolition": 20
+    },
+    "grow": {
+      "ad": 2,
+      "de": 2.1,
+      "tact": 0.8,
+      "speed": 0.58,
+      "demolition": 1.4
+    },
+    "img": "warrior (231).jpeg",
+    "tactics_idx": 153
+  },
+  {
+    "id": 147,
+    "cost": 3.5,
+    "camp": "汉",
+    "name": "荀彧",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 42,
+      "de": 85,
+      "tact": 99,
+      "speed": 46,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 0.53,
+      "de": 1.82,
+      "tact": 2.55,
+      "speed": 0.48,
+      "demolition": 1.48
+    },
+    "img": "warrior (207).jpeg",
+    "tactics_idx": 154
+  },
+  {
+    "id": 148,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "献帝",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 38,
+      "de": 88,
+      "tact": 80,
+      "speed": 77,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 0.48,
+      "de": 1.37,
+      "tact": 1.33,
+      "speed": 1.27,
+      "demolition": 0.35
+    },
+    "img": "warrior (206).jpeg",
+    "tactics_idx": 155
+  },
+  {
+    "id": 149,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "马谡",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 55,
+      "de": 88,
+      "tact": 90,
+      "speed": 92,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 0.65,
+      "de": 1.19,
+      "tact": 1.79,
+      "speed": 1.48,
+      "demolition": 0.38
+    },
+    "img": "warrior (205).jpeg",
+    "tactics_idx": 150
+  },
+  {
+    "id": 150,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "蒋琬",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "重步兵",
+      "长枪兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 77,
+      "de": 92,
+      "tact": 97,
+      "speed": 39,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.82,
+      "de": 1.53,
+      "tact": 2.08,
+      "speed": 0.95,
+      "demolition": 1.52
+    },
+    "img": "warrior (230).jpeg",
+    "tactics_idx": 151
+  },
+  {
+    "id": 151,
+    "cost": 3,
+    "camp": "群",
+    "name": "左慈",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": "xp",
+    "skin": [],
+    "attr": {
+      "ad": 76,
+      "de": 75,
+      "tact": 85,
+      "speed": 50,
+      "demolition": 2
+    },
+    "grow": {
+      "ad": 1.46,
+      "de": 1.76,
+      "tact": 1.69,
+      "speed": 1.49,
+      "demolition": 0.33
+    },
+    "img": "warrior (232).jpeg",
+    "tactics_idx": 156
+  },
+  {
+    "id": 152,
+    "cost": 3.5,
+    "camp": "晋",
+    "name": "司马懿",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "白衣死士",
+      "禁卫"
+    ],
+    "sign": "xp",
+    "skin": [
+      "152.webp"
+    ],
+    "attr": {
+      "ad": 85,
+      "de": 92,
+      "tact": 108,
+      "speed": 37,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 1.01,
+      "de": 1.94,
+      "tact": 2.87,
+      "speed": 0.54,
+      "demolition": 1.42
+    },
+    "img": "152.jpeg",
+    "tactics_idx": 157
+  },
+  {
+    "id": 153,
+    "cost": 3.5,
+    "camp": "吴",
+    "name": "孙权",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "解烦兵"
+    ],
+    "sign": "xp",
+    "skin": [
+      "153.webp"
+    ],
+    "attr": {
+      "ad": 75,
+      "de": 86,
+      "tact": 92,
+      "speed": 59,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 0.78,
+      "de": 1.78,
+      "tact": 2.26,
+      "speed": 0.87,
+      "demolition": 0.7
+    },
+    "img": "153.jpeg",
+    "tactics_idx": 158
+  },
+  {
+    "id": 154,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "姜维",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "木牛流马"
+    ],
+    "sign": "xp",
+    "skin": [
+      "154.webp"
+    ],
+    "attr": {
+      "ad": 82,
+      "de": 84,
+      "tact": 89,
+      "speed": 84,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 1.66,
+      "de": 1.45,
+      "tact": 1.97,
+      "speed": 1.25,
+      "demolition": 0.45
+    },
+    "img": "154.jpeg",
+    "tactics_idx": 159
+  },
+  {
+    "id": 155,
+    "cost": 3,
+    "camp": "汉",
+    "name": "孙坚",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 84,
+      "de": 83,
+      "tact": 62,
+      "speed": 56,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 1.72,
+      "de": 1.83,
+      "tact": 0.72,
+      "speed": 1.18,
+      "demolition": 1.38
+    },
+    "img": "warrior (4).png",
+    "tactics_idx": 160
+  },
+  {
+    "id": 156,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "曹操",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "铁骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 76,
+      "de": 88,
+      "tact": 72,
+      "speed": 78,
+      "demolition": 4
+    },
+    "grow": {
+      "ad": 1.48,
+      "de": 2.32,
+      "tact": 1.38,
+      "speed": 1.16,
+      "demolition": 0.33
+    },
+    "img": "warrior (2).png",
+    "tactics_idx": 161
+  },
+  {
+    "id": 157,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "刘备",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 73,
+      "de": 76,
+      "tact": 70,
+      "speed": 36,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 1.32,
+      "de": 1.52,
+      "tact": 1.18,
+      "speed": 0.83,
+      "demolition": 1.48
+    },
+    "img": "warrior (3).png",
+    "tactics_idx": 162
+  },
+  {
+    "id": 158,
+    "cost": 3,
+    "camp": "蜀",
+    "name": "黄忠",
+    "gender": "男",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "长弓兵",
+      "死士"
+    ],
+    "sign": "xp",
+    "skin": [
+      "158.webp"
+    ],
+    "attr": {
+      "ad": 95,
+      "de": 86,
+      "tact": 72,
+      "speed": 55,
+      "demolition": 22
+    },
+    "grow": {
+      "ad": 2.51,
+      "de": 1.88,
+      "tact": 0.56,
+      "speed": 0.88,
+      "demolition": 1.02
+    },
+    "img": "158.jpeg",
+    "tactics_idx": 163
+  },
+  {
+    "id": 159,
+    "cost": 3,
+    "camp": "晋",
+    "name": "裴秀",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 40,
+      "de": 82,
+      "tact": 85,
+      "speed": 46,
+      "demolition": 17
+    },
+    "grow": {
+      "ad": 0.53,
+      "de": 1.45,
+      "tact": 1.88,
+      "speed": 0.78,
+      "demolition": 1.48
+    },
+    "img": "159.jpeg",
+    "tactics_idx": 164
+  },
+  {
+    "id": 160,
+    "cost": 3,
+    "camp": "群",
+    "name": "司马徽",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "长枪兵",
+      "重步兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 55,
+      "de": 83,
+      "tact": 93,
+      "speed": 45,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 0.64,
+      "de": 1.7,
+      "tact": 2.25,
+      "speed": 0.6,
+      "demolition": 0.9
+    },
+    "img": "160.jpeg",
+    "tactics_idx": 165
+  },
+  {
+    "id": 161,
+    "cost": 3,
+    "camp": "汉",
+    "name": "冯嫽",
+    "gender": "女",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "轻骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 50,
+      "de": 86,
+      "tact": 82,
+      "speed": 86,
+      "demolition": 12
+    },
+    "grow": {
+      "ad": 0.73,
+      "de": 1.46,
+      "tact": 1.72,
+      "speed": 1.52,
+      "demolition": 0.79
+    },
+    "img": "161.jpeg",
+    "tactics_idx": 166
+  },
+  {
+    "id": 162,
+    "cost": 3,
+    "camp": "晋",
+    "name": "刘徽",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 50,
+      "de": 85,
+      "tact": 95,
+      "speed": 55,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 0.66,
+      "de": 1.65,
+      "tact": 2.18,
+      "speed": 0.88,
+      "demolition": 0.8
+    },
+    "img": "162.jpeg",
+    "tactics_idx": 167
+  },
+  {
+    "id": 5008,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "蔡文姬",
+    "gender": "女",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": "sp",
+    "skin": [
+      "8.webp"
+    ],
+    "attr": {
+      "ad": 61,
+      "de": 82,
+      "tact": 90,
+      "speed": 45,
+      "demolition": 16
+    },
+    "grow": {
+      "ad": 0.89,
+      "de": 0.99,
+      "tact": 1.53,
+      "speed": 0.54,
+      "demolition": 1.14
+    },
+    "img": "8.jpeg",
+    "tactics_idx": 8
+  },
+  {
+    "id": 5016,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "姜维",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "warrior (130).jpeg"
+    ],
+    "attr": {
+      "ad": 92,
+      "de": 89,
+      "tact": 91,
+      "speed": 61,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.61,
+      "de": 1.68,
+      "tact": 1.21,
+      "speed": 0.82,
+      "demolition": 0.65
+    },
+    "img": "warrior (1).png",
+    "tactics_idx": 16
+  },
+  {
+    "id": 5018,
+    "cost": 2.5,
+    "camp": "魏",
+    "name": "张郃",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 91,
+      "de": 95,
+      "tact": 80,
+      "speed": 82,
+      "demolition": 5
+    },
+    "grow": {
+      "ad": 1.59,
+      "de": 1.79,
+      "tact": 0.96,
+      "speed": 1.32,
+      "demolition": 0.36
+    },
+    "img": "warrior (90).jpeg",
+    "tactics_idx": 18
+  },
+  {
+    "id": 5022,
+    "cost": 2.5,
+    "camp": "汉",
+    "name": "卢植",
+    "gender": "男",
+    "arms": "骑",
+    "range": 1,
+    "up_arms": [
+      "禁卫",
+      "重骑兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 108,
+      "de": 132,
+      "tact": 123,
+      "speed": 89,
+      "demolition": 7
+    },
+    "grow": {
+      "ad": 0.75,
+      "de": 1.32,
+      "tact": 0.82,
+      "speed": 1.53,
+      "demolition": 0.67
+    },
+    "img": "warrior (80).jpeg",
+    "tactics_idx": 22
+  },
+  {
+    "id": 5023,
+    "cost": 3.5,
+    "camp": "蜀",
+    "name": "赵云",
+    "gender": "男",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "禁卫",
+      "长枪兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "1013.webp"
+    ],
+    "attr": {
+      "ad": 101,
+      "de": 92,
+      "tact": 78,
+      "speed": 65,
+      "demolition": 13
+    },
+    "grow": {
+      "ad": 2.27,
+      "de": 2.23,
+      "tact": 1.12,
+      "speed": 1.14,
+      "demolition": 1.38
+    },
+    "img": "warrior (8).jpeg",
+    "tactics_idx": 145
+  },
+  {
+    "id": 5026,
+    "cost": 2,
+    "camp": "群",
+    "name": "甄洛",
+    "gender": "女",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "长弓兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "1023.webp"
+    ],
+    "attr": {
+      "ad": 65,
+      "de": 75,
+      "tact": 90,
+      "speed": 42,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 1.31,
+      "de": 1.29,
+      "tact": 0.88,
+      "speed": 0.85,
+      "demolition": 0.94
+    },
+    "img": "warrior (104).jpeg",
+    "tactics_idx": 146
+  },
+  {
+    "id": 5028,
+    "cost": 2,
+    "camp": "吴",
+    "name": "周姬",
+    "gender": "女",
+    "arms": "步",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": "sp",
+    "skin": [
+      "warrior (172).jpeg"
+    ],
+    "attr": {
+      "ad": 25,
+      "de": 49,
+      "tact": 80,
+      "speed": 35,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.3,
+      "de": 0.99,
+      "tact": 1.62,
+      "speed": 0.47,
+      "demolition": 1.2
+    },
+    "img": "warrior (100).jpeg",
+    "tactics_idx": 28
+  },
+  {
+    "id": 5029,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "孙尚香",
+    "gender": "女",
+    "arms": "弓",
+    "range": 4,
+    "up_arms": [
+      "弩兵",
+      "死士"
+    ],
+    "sign": "sp",
+    "skin": [
+      "1043.webp"
+    ],
+    "attr": {
+      "ad": 90,
+      "de": 77,
+      "tact": 62,
+      "speed": 59,
+      "demolition": 9
+    },
+    "grow": {
+      "ad": 1.7,
+      "de": 1.35,
+      "tact": 0.57,
+      "speed": 0.79,
+      "demolition": 0.72
+    },
+    "img": "warrior (99).jpeg",
+    "tactics_idx": 29
+  },
+  {
+    "id": 5030,
+    "cost": 3,
+    "camp": "群",
+    "name": "张角",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "死士"
+    ],
+    "sign": "sp",
+    "skin": [
+      "1019.webp"
+    ],
+    "attr": {
+      "ad": 21,
+      "de": 67,
+      "tact": 93,
+      "speed": 85,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 0.32,
+      "de": 1.01,
+      "tact": 2.36,
+      "speed": 1.72,
+      "demolition": 0.27
+    },
+    "img": "warrior (85).jpeg",
+    "tactics_idx": 30
+  },
+  {
+    "id": 5033,
+    "cost": 3,
+    "camp": "魏",
+    "name": "夏侯渊",
+    "gender": "男",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "轻骑兵",
+      "弓骑兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "33.webp"
+    ],
+    "attr": {
+      "ad": 91,
+      "de": 90,
+      "tact": 66,
+      "speed": 100,
+      "demolition": 10
+    },
+    "grow": {
+      "ad": 2,
+      "de": 1.85,
+      "tact": 0.76,
+      "speed": 2.04,
+      "demolition": 0.69
+    },
+    "img": "33.jpeg",
+    "tactics_idx": 147
+  },
+  {
+    "id": 5037,
+    "cost": 2.5,
+    "camp": "吴",
+    "name": "太史慈",
+    "gender": "男",
+    "arms": "弓",
+    "range": 5,
+    "up_arms": [
+      "弩兵",
+      "弓骑兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "1036.webp"
+    ],
+    "attr": {
+      "ad": 98,
+      "de": 89,
+      "tact": 67,
+      "speed": 65,
+      "demolition": 8
+    },
+    "grow": {
+      "ad": 1.98,
+      "de": 1.8,
+      "tact": 0.62,
+      "speed": 1.05,
+      "demolition": 0.57
+    },
+    "img": "warrior (98).jpeg",
+    "tactics_idx": 148
+  },
+  {
+    "id": 5058,
+    "cost": 2.5,
+    "camp": "蜀",
+    "name": "祝融夫人",
+    "gender": "女",
+    "arms": "骑",
+    "range": 3,
+    "up_arms": [
+      "蛮兵",
+      "轻骑兵"
+    ],
+    "sign": "sp",
+    "skin": [
+      "1015.webp"
+    ],
+    "attr": {
+      "ad": 88,
+      "de": 81,
+      "tact": 30,
+      "speed": 73,
+      "demolition": 3
+    },
+    "grow": {
+      "ad": 1.91,
+      "de": 1.24,
+      "tact": 0.32,
+      "speed": 1.01,
+      "demolition": 0.25
+    },
+    "img": "warrior (84).jpeg",
+    "tactics_idx": 58
+  },
+  {
+    "id": 5059,
+    "cost": 3,
+    "camp": "晋",
+    "name": "钟会",
+    "gender": "男",
+    "arms": "弓",
+    "range": 3,
+    "up_arms": [
+      "弩兵",
+      "禁卫"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 85,
+      "de": 87,
+      "tact": 91,
+      "speed": 55,
+      "demolition": 11
+    },
+    "grow": {
+      "ad": 1.24,
+      "de": 1.4,
+      "tact": 2.01,
+      "speed": 0.72,
+      "demolition": 0.66
+    },
+    "img": "warrior (112).jpeg",
+    "tactics_idx": 59
+  },
+  {
+    "id": 5094,
+    "cost": 3,
+    "camp": "吴",
+    "name": "黄盖",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "禁卫",
+      "重步兵"
+    ],
+    "sign": "sp",
+    "skin": [],
+    "attr": {
+      "ad": 85,
+      "de": 93,
+      "tact": 67,
+      "speed": 35,
+      "demolition": 18
+    },
+    "grow": {
+      "ad": 1.49,
+      "de": 2.33,
+      "tact": 0.67,
+      "speed": 0.41,
+      "demolition": 2.06
+    },
+    "img": "warrior (69).jpeg",
+    "tactics_idx": 149
+  },
+  {
+    "id": 10001,
+    "cost": 10,
+    "camp": "群",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10002,
+    "cost": 10,
+    "camp": "群",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10003,
+    "cost": 10,
+    "camp": "群",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10004,
+    "cost": 10,
+    "camp": "魏",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10005,
+    "cost": 10,
+    "camp": "魏",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10006,
+    "cost": 10,
+    "camp": "魏",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10007,
+    "cost": 10,
+    "camp": "蜀",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10008,
+    "cost": 10,
+    "camp": "蜀",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10009,
+    "cost": 10,
+    "camp": "蜀",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10010,
+    "cost": 10,
+    "camp": "吴",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10011,
+    "cost": 10,
+    "camp": "吴",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10012,
+    "cost": 10,
+    "camp": "吴",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10013,
+    "cost": 10,
+    "camp": "汉",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10014,
+    "cost": 10,
+    "camp": "汉",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10015,
+    "cost": 10,
+    "camp": "汉",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10016,
+    "cost": 10,
+    "camp": "晋",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "弓",
+    "range": 2,
+    "up_arms": [
+      "长弓兵",
+      "弩兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10017,
+    "cost": 10,
+    "camp": "晋",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "步",
+    "range": 2,
+    "up_arms": [
+      "重步兵",
+      "禁卫"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  },
+  {
+    "id": 10018,
+    "cost": 10,
+    "camp": "晋",
+    "name": "侍卫",
+    "gender": "男",
+    "arms": "骑",
+    "range": 2,
+    "up_arms": [
+      "轻骑兵",
+      "重骑兵"
+    ],
+    "sign": null,
+    "skin": [],
+    "attr": {
+      "ad": 15,
+      "de": 15,
+      "tact": 15,
+      "speed": 15,
+      "demolition": 15
+    },
+    "grow": {
+      "ad": 0.8,
+      "de": 0.8,
+      "tact": 0.8,
+      "speed": 0.8,
+      "demolition": 0.8
+    },
+    "img": "warrior (1000).jpeg",
+    "tactics_idx": 0
+  }
+]

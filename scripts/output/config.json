@@ -1,0 +1,100 @@
+[
+  {
+    "步": [
+      {
+        "name": "文韬",
+        "arm_type": "步",
+        "arm_belong": "通用",
+        "describe": "第3回合起，每回合首次造成的策略伤害提升15%"
+      },
+      {
+        "name": "勇毅",
+        "arm_type": "步",
+        "arm_belong": "通用",
+        "describe": "受到弓兵和步兵的策略伤害降低15%"
+      },
+      {
+        "name": "利刃",
+        "arm_type": "步",
+        "arm_belong": "通用",
+        "describe": "自身每存在一个非主动类战法，攻击属性提高22"
+      },
+      {
+        "name": "列阵",
+        "arm_type": "步",
+        "arm_belong": "通用",
+        "describe": "造成的主动战法伤害提高10%"
+      },
+      {
+        "name": "守备",
+        "arm_type": "步",
+        "arm_belong": "通用",
+        "describe": "受到所有伤害降低6%，作为防守方时，受到的所有伤害额外降低10%"
+      }
+    ],
+    "骑": [
+      {
+        "name": "挫锐",
+        "arm_type": "骑",
+        "arm_belong": "通用",
+        "describe": "对兵力最高的敌军造成的所有伤害提升18%"
+      },
+      {
+        "name": "绕后",
+        "arm_type": "骑",
+        "arm_belong": "通用",
+        "describe": "对敌军中军及大营造成的所有伤害提升10%"
+      },
+      {
+        "name": "急行",
+        "arm_type": "骑",
+        "arm_belong": "通用",
+        "describe": "前3回合优先行动"
+      },
+      {
+        "name": "出奇",
+        "arm_type": "骑",
+        "arm_belong": "通用",
+        "describe": "第1回合受到的所有伤害降低60%"
+      },
+      {
+        "name": "难测",
+        "arm_type": "骑",
+        "arm_belong": "通用",
+        "describe": "受到普通攻击及追击战法的伤害降低25%"
+      }
+    ],
+    "弓": [
+      {
+        "name": "齐射",
+        "arm_type": "弓",
+        "arm_belong": "通用",
+        "describe": "正式回合开始后，前3回合造成的所有伤害提高15%"
+      },
+      {
+        "name": "地利",
+        "arm_type": "弓",
+        "arm_belong": "通用",
+        "describe": "位于前锋时防御属性提升24；位于中军时防御，谋略属性提升10；位于大营时攻击，谋略，防御属性提升6"
+      },
+      {
+        "name": "迂回",
+        "arm_type": "弓",
+        "arm_belong": "通用",
+        "describe": "受到的所有伤害降低8%"
+      },
+      {
+        "name": "直射",
+        "arm_type": "弓",
+        "arm_belong": "通用",
+        "describe": "造成的所有伤害提升10%，与目标距离每提升1，则造成的所有伤害降低2%"
+      },
+      {
+        "name": "散射",
+        "arm_type": "弓",
+        "arm_belong": "通用",
+        "describe": "首次普通攻击时同时对附近的敌军造成伤害（伤害率40%）"
+      }
+    ]
+  }
+]

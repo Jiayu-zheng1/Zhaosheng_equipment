@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/*
+ * 率土之滨模拟助手 — 全局样式
+ * 移动端优先设计，深色主题为主
+ */
+
+:root {
+  --background: #1a1a2e;
+  --foreground: #e0e0e0;
+  --surface: #16213e;
+  --surface-light: #0f3460;
+  --primary: #e94560;
+  --accent: #ffd700;
+  --muted: #8892b0;
+  --success: #4caf50;
+  --danger: #ff5252;
+  --warning: #ffc107;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: Arial, Helvetica, sans-serif;
+  touch-action: manipulation;
+  overscroll-behavior: none;
+}
+
+img {
+  display: inline-block;
+  pointer-events: none;
+  -webkit-touch-callout: none;
+}
+
+span {
+  display: contents;
+  font-size: 3vw;
+}
+
+button {
+  border: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+}
+
+/* ====== 阵营背景色 ====== */
+.bg-shu  { background: linear-gradient(to right bottom, black, rgb(2, 121, 38)); }
+.bg-han  { background: linear-gradient(to right bottom, black, rgb(121, 1, 123)); }
+.bg-qun  { background: linear-gradient(to right bottom, black, rgb(118, 118, 118)); }
+.bg-wu   { background: linear-gradient(to right bottom, black, rgb(122, 2, 2)); }
+.bg-wei  { background: linear-gradient(to right bottom, black, rgb(3, 65, 112)); }
+.bg-jin  { background: linear-gradient(to right bottom, black, rgb(1, 125, 117)); }
+
+/* ====== 战法类型色 ====== */
+.command-type  { background: #009c10; }
+.active-type   { background: #9c0000; }
+.combo-type    { background: #8a009c; }
+.passive-type  { background: #004bae; }
+
+.command-type-linear  { background: linear-gradient(to right bottom, #012504, #00790c); }
+.active-type-linear   { background: linear-gradient(to right bottom, #280101, #7b0000); }
+.combo-type-linear    { background: linear-gradient(to right bottom, #1e0126, #76007e); }
+.passive-type-linear  { background: linear-gradient(to right bottom, #01092c, #002f7a); }
+
+/* ====== 黑色遮罩 ====== */
+.black-tape-wu  { background: linear-gradient(to bottom, rgba(92,0,0,0.9), rgba(92,0,0,0.9), rgba(92,0,0,0.1)); }
+.black-tape-wei { background: linear-gradient(to bottom, rgba(0,41,92,0.9), rgba(0,41,92,0.9), rgba(0,41,92,0.1)); }
+.black-tape-shu { background: linear-gradient(to bottom, rgba(0,90,13,0.9), rgba(0,90,13,0.9), rgba(0,90,13,0.1)); }
+.black-tape-qun { background: linear-gradient(to bottom, rgba(42,42,42,0.9), rgba(40,40,40,0.9), rgba(73,73,73,0.1)); }
+.black-tape-han { background: linear-gradient(to bottom, rgba(92,0,74,0.9), rgba(92,0,74,0.9), rgba(92,0,74,0)); }
+.black-tape-jin { background: linear-gradient(to bottom, rgba(0,93,88,0.9), rgba(0,93,88,0.9), rgba(1,112,107,0.1)); }
+
+/* ====== 动画 ====== */
+@keyframes fadeIn {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInSlight {
+  0%   { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes emergeUp {
+  0%   { transform: translateY(50%); opacity: 0.5; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes livelyEmerge {
+  0%   { opacity: 0; transform: scale(0.7); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes scaleClick {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(0.85); }
+  100% { transform: scale(1); }
+}
+
+.animate-fade-in   { animation: fadeIn 0.3s ease forwards; }
+.animate-emerge-up  { animation: emergeUp 0.4s ease forwards; }
+.animate-lively     { animation: livelyEmerge 0.3s ease forwards; }
+.animate-click      { animation: scaleClick 0.15s ease; }
